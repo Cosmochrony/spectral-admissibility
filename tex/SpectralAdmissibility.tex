@@ -1625,8 +1625,7 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   \subsection{Explicit example: $p = 5$, $q = 29$}
     \label{sec:step6a-p5q29}
 
-    The case $p = 5$ is structurally connected to Step~5.
-    The $p+1 = 6$ solutions to~\eqref{eq:sum-of-4-squares} are
+    For $p = 5$, the $p+1 = 6$ solutions to~\eqref{eq:sum-of-4-squares} are
     \begin{equation}
       \Omega_5 = \bigl\{
       (1, \pm 2, 0, 0),\;
@@ -1635,14 +1634,10 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \bigr\},
       \label{eq:omega5}
     \end{equation}
-    which are the same norm-5 integer quaternions that, when lifted to
-    $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$ via the spinor map, give the
-    order-10 generating set $10a \cup 10b$ studied in Step~5.
-    The structural analogy is therefore exact at the level of the integer
-    quaternion data $\Omega_p$; the target groups differ ($\mathrm{SL}(2,
-\mathbb{F}_5)$ in Step~5 versus $\mathrm{PSL}(2,\mathbb{F}_q)$ or
-    $\mathrm{PGL}(2,\mathbb{F}_q)$ with $q > 5$ in Step~6), but the
-    generating mechanism is the same.
+    They are not the order-10 generators $10a \cup 10b$ of Step~5: a norm-5 quaternion
+    has determinant $5 \equiv 0$ in $\mathbb{F}_5$, so it does not lie in
+    $\mathrm{SL}(2,\mathbb{F}_5) \cong 2I$, and $|\Omega_5| = 6$ while
+    $|10a \cup 10b| = 24$.
 
     For $q = 29$: one has $\mathbf{i}_{29} = 12$ (since $12^2 \equiv -1
 \pmod{29}$) and $r = 11$ (since $11^2 \equiv 5 \pmod{29}$), giving
@@ -1683,29 +1678,24 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     The quantity $\kappa_j$ measures the coherence between $S_p$ and the
     representation $\rho_j$ per generator per dimension.
 
-    The results of Steps~4 and~5 already show that $\kappa_j$ decreases
-    with $j$ in the two smallest groups:
+    Steps~4 and~5 give the following values:
     \begin{itemize}
-      \item On $Q_8$: $\kappa_{1/2} = 0$ and $\kappa_1 = -1/3 < 0$
-      (Pauli tracelessness forces $\mu_{\rho_4} = 0$ exactly).
-      \item On $2I$: $\kappa_{1/2} > \kappa_1 > \kappa_{3/2} \geq \kappa_2$
-      (the golden ratio identity controls the two lowest levels, and the
-      hierarchy extends upward).
+      \item On $Q_8$: $\kappa = 0$ on the two-dimensional sector
+      (Pauli tracelessness forces $\mu_{\rho_4} = 0$ exactly) and $\kappa = -1/3$
+      on the three non-trivial one-dimensional sectors.
+      \item On $2I$ with $S = 10a \cup 10b$:
+      $\kappa_{1/2} = \kappa_{3/2} = 1/4$, $\kappa_1 = 1/6$, $\kappa_2 = 0$ and
+      $\kappa_{5/2} = -1/6$.
+      On $2I$, $\kappa_j$ is therefore not monotone in $j$ ($\kappa_1 < \kappa_{3/2}$).
     \end{itemize}
-    The structural reason is the behaviour of the $\mathrm{SU}(2)$ characters
+    For large $j$, the $\mathrm{SU}(2)$ characters
     \begin{equation}
-      \chi_j(\theta) = \frac{\sin\bigl((2j+1)\theta/2\bigr)}{\sin(\theta/2)},
+      \chi_j(\theta) = \frac{\sin\bigl((2j+1)\theta/2\bigr)}{\sin(\theta/2)}
       \label{eq:SU2-character}
     \end{equation}
-    which oscillate increasingly rapidly as $j$ grows.
-    For the LPS generators, which are concentrated at a definite conjugacy
-    class in $\mathrm{PSL}(2,\mathbb{F}_q)$, the sum $\sum_{g \in S_p}
-\chi_j(g)$ experiences growing cancellations as $j$ increases, because
-    the numerator in~\eqref{eq:SU2-character} oscillates while the
-    denominator does not.
-    The normalised correlation $\kappa_j$ therefore tends to decrease with
-    $j$, pushing $\lambda_j$ upward and the admissibility window
-    $A^{\max}_j$ downward for large spin.
+    are bounded by $1/|\sin(\theta/2)|$, so for a fixed finite generating set
+    without the elements $\pm 1$ one has $\kappa_j \to 0$, hence $\lambda_j \to |S|$, as
+    $j \to \infty$; this bound gives no ordering among low $j$.
 
     The question of Step~6 is whether this hierarchy extends to the LPS
     generating sets.
@@ -1732,12 +1722,6 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \item \emph{Structurally analogous.} $S_p$ plays, for the LPS family, the
       role that the order-4 generators play for $Q_8$ and the order-10 generators
       for $2I$; the groups themselves are not nested.
-      \item \emph{Structurally analogous to Step~5.}
-      The $p = 5$ integer quaternion data $\Omega_5$ are the same norm-5
-      quaternions used in $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$.
-      Step~5 and Step~6 share the same generating mechanism; they differ
-      only in the target group ($\mathrm{SL}(2,\mathbb{F}_5)$ versus the
-      LPS family with $q > p$).
     \end{enumerate}
     The resulting Ramanujan Cayley graphs on $\mathrm{PSL}(2,\mathbb{F}_q)$
     or $\mathrm{PGL}(2,\mathbb{F}_q)$ form a family of growing finite groups distinct
@@ -2499,8 +2483,9 @@ $\Delta(27)$ and $\Sigma(168)$}
     established by these results.
 
     The algebraic origin of the hierarchy is uniform across the groups studied.
-    At every level, the generating set $S$ has higher character coherence
-    with the lowest-dimensional faithful representations than with the higher ones.
+    On each group studied, no sector has higher character coherence with the generating
+    set $S$ than the lowest-dimensional faithful representations, with ties (spin
+    $\tfrac{3}{2}$ on $2I$, six abelian sectors on $\Delta(27)$).
     This coherence, measured by $\kappa_j = \mu_j/d$ (with $d = |S|$), is the
     fundamental observable driving the admissibility selection.
 

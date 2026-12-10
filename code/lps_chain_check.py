@@ -15,6 +15,9 @@ Reproduces every number used in Sections 9-10 and in the corrected chain stateme
    |mu_j| <= B_p/(2j+1) with B_p = sum_g 1/sin(phi_g), so lambda_j > lambda_{1/2} for 2j+1 > B_p/mu_{1/2};
    the finitely many smaller j are checked directly.
 
+5. kappa_j = mu_j/|S| on 2I with S = 10a u 10b (classes of real part cos(pi/5) and cos(3pi/5), 12 each), and
+   the facts used for Omega_5: det = 5 = 0 in F_5 and |Omega_5| = 6.
+
 Deterministic; no randomness. Run: python code/lps_chain_check.py
 """
 import itertools
@@ -156,3 +159,9 @@ if __name__ == "__main__":
         worst = max(mu(p, n) for n in range(2, n_cut + 1))
         print(f"   p = {p:3d}: mu_1/2 = {m_half:.4f}, tail cut 2j+1 > {B / m_half:.2f},"
               f" max mu_j below cut = {worst:.4f}, holds for all j: {worst < m_half}")
+
+    print("\n5. kappa_j on 2I, S = 10a u 10b (|S| = 24); Omega_5 facts")
+    for n in range(1, 6):
+        m = sum(12 * sin((n + 1) * psi) / sin(psi) for psi in (3.141592653589793 / 5, 3 * 3.141592653589793 / 5)) / (n + 1)
+        print(f"   j = {n/2}: mu = {m:.4f}, lambda = {24 - m:.4f}, kappa = {m/24:.4f}")
+    print(f"   |Omega_5| = {len(omega(5))}, norms mod 5 = {sorted({(a*a+b*b+c*c+d*d) % 5 for (a,b,c,d) in omega(5)})}")
