@@ -4,9 +4,10 @@ Reproduces every number used in Sections 9-10 and in the corrected chain stateme
 
 1. Subgroups (exhaustive search, every prime q <= 31):
    - Q8 embeds in SL(2,F_q) for every odd q, and in PSL(2,F_q) for no q;
-   - 2I = SL(2,5) embeds in SL(2,F_q), and A5 in PSL(2,F_q), exactly for q = 0, +-1 (mod 10).
+   - 2I = SL(2,5) embeds in SL(2,F_q), and A5 in PSL(2,F_q), exactly for q = 5 or q = +-1 (mod 10).
 2. LPS quaternions viewed in SU(2) (p = 5, 13, 17, 29):
-   - the operator T_j = sum_g pi_j(g) on the spin-j space V_j is scalar for j <= 3/2 and not scalar for j >= 2;
+   - the operator T_j = sum_g pi_j(g) on the spin-j space V_j is scalar for j <= 3/2 and not scalar for
+     2 <= j <= floor(p/2);
    - mu_j = tr(T_j)/(2j+1) equals the character formula of eq. (mu-lps-su2).
 3. Table tab:lps-chain: lambda_{1/2}, lambda_max = max_{1/2 < j <= floor(p/2)} lambda_j and R_p for
    p = 5, 13, 17, 29, 61, 89, with the Ramanujan-window comparison.

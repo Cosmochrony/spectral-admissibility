@@ -51,7 +51,7 @@ to the binary icosahedral group
 
 2I ⊂ SU(2)
 
-the largest of the exceptional (binary polyhedral) finite subgroups of SU(2).
+the largest of the exceptional finite subgroups of SU(2) (binary tetrahedral, octahedral and icosahedral).
 
 Using the order-10 generating classes of 2I, the same admissibility envelope
 produces a four-level hierarchy across spin sectors with contrast

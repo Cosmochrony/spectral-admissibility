@@ -48,7 +48,8 @@ exact saturation boundary, demonstrating structural stability beyond the
 perturbative regime.
 
 The analysis is extended to the binary icosahedral group $2I$, the largest of the
-exceptional (binary polyhedral) finite subgroups of $\mathrm{SU}(2)$, where the same admissibility envelope generates
+exceptional finite subgroups of $\mathrm{SU}(2)$ (binary tetrahedral, octahedral and
+icosahedral), where the same admissibility envelope generates
 a four-level hierarchy across spin sectors with contrast $\sqrt{14/9}$.
 Together these results provide explicit realizations of spectral admissibility
 along the chain
@@ -1166,9 +1167,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     The binary icosahedral group $2I$ is the double cover of the icosahedral
     rotation group $A_5 \cong \mathrm{PSL}(2,\mathbb{F}_5)$, and has order
     $|2I| = 120$.
-    It is the largest of the three exceptional (binary polyhedral) finite subgroups of
-    $\mathrm{SU}(2)$, the others being the binary tetrahedral and octahedral groups; the cyclic
-    and dicyclic subgroups of $\mathrm{SU}(2)$ have unbounded order.
+    It is the largest of the three exceptional finite subgroups of $\mathrm{SU}(2)$, the others
+    being the binary tetrahedral and octahedral groups; the cyclic and dicyclic subgroups of
+    $\mathrm{SU}(2)$ have unbounded order.
     It sits in the inclusion chain
     \begin{equation}
       Q_8 \subset 2I \subset \mathrm{SU}(2),
@@ -1417,15 +1418,14 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   $2$-subgroups are dihedral (possibly Klein four-groups) for odd $q$ and elementary abelian
   for even $q$; hence $2I \supset Q_8$ does not embed either.
   The group $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$ embeds in $\mathrm{SL}(2,\mathbb{F}_q)$, and
-  its image $A_5$ in $\mathrm{PSL}(2,\mathbb{F}_q)$, only for $q \equiv 0, \pm 1 \pmod{10}$;
+  its image $A_5$ in $\mathrm{PSL}(2,\mathbb{F}_q)$, only for $q = 5$ or $q \equiv \pm 1 \pmod{10}$
+  ($q$ prime);
   for the field $q = 17$ of the pair $(p,q) = (13,17)$ tabulated below, even $A_5$ is absent.
   An exhaustive search over the primes $q \leq 31$ (\texttt{code/lps\_chain\_check.py})
   confirms these statements.
   Nor do the LPS graphs approximate $S^3$: as $q \to \infty$ at fixed $p$ they converge
   locally to the $(p+1)$-regular tree (Section~\ref{sec:step6b}).
-  What the LPS family shares with Steps~4 and~5 is the integer quaternion data that define
-  its generators.
-  The first step is therefore an explicit symmetric generating set whose structural role is
+  The first step is an explicit symmetric generating set whose structural role is
   analogous to the order-4 generators of $Q_8$ and the order-10 generators of $2I$.
   This section constructs it via the LPS construction~\cite{LPS1988}.
 
@@ -1674,12 +1674,12 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       = \frac{1}{(p+1)\dim\rho} \sum_{g \in S_p} \chi_\rho(g).
       \label{eq:coherence}
     \end{equation}
-    As a guiding heuristic, the low-dimensional representations of
-    $\mathrm{PSL}(2,\mathbb{F}_q)$ play the role of discrete analogues of
-    the low-spin representations of $\mathrm{SU}(2)$ in the large-$q$ limit.
-    We index them by $j$ accordingly, writing $\kappa_j$ for $\kappa_{\rho_j}$,
-    with the understanding that the identification with $\mathrm{SU}(2)$ spins
-    is an asymptotic guide, not a formal equivalence at finite $q$.
+    As a guiding heuristic only, low-dimensional representations are indexed by
+    $j$ by analogy with the spin-$j$ representations of $\mathrm{SU}(2)$, writing
+    $\kappa_j$ for $\kappa_{\rho_j}$.
+    The index is a label, not an identification: no large-$q$ limit relates the
+    representations of $\mathrm{PSL}(2,\mathbb{F}_q)$ to $\mathrm{SU}(2)$ spins, and
+    half-integer $j$ are not representations of $\mathrm{PSL}(2,\mathbb{F}_q)$.
     The quantity $\kappa_j$ measures the coherence between $S_p$ and the
     representation $\rho_j$ per generator per dimension.
 
@@ -1739,16 +1739,14 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       only in the target group ($\mathrm{SL}(2,\mathbb{F}_5)$ versus the
       LPS family with $q > p$).
     \end{enumerate}
-    This construction provides the natural large-group continuation of the
-    $Q_8$ and $2I$ cases.
     The resulting Ramanujan Cayley graphs on $\mathrm{PSL}(2,\mathbb{F}_q)$
-    or $\mathrm{PGL}(2,\mathbb{F}_q)$ constitute the canonical testing ground
-    for the spectral admissibility programme in the limit approaching
-    $\mathrm{SU}(2)$, with the normalised character correlation
-    $\kappa_\rho$~\eqref{eq:coherence} as the key observable of Step~6.
+    or $\mathrm{PGL}(2,\mathbb{F}_q)$ form a family of growing finite groups distinct
+    from the chain $Q_8 \subset 2I \subset \mathrm{SU}(2)$.
+    Step~6 studies their generating sets through the normalised character correlation
+    $\kappa_\rho$~\eqref{eq:coherence}.
   % <<< End input: 09-sl/sl.tex
   % >>> Begin input: 10-step6bcd/step6bcd.tex
-\section{Spectrum, Admissibility, and the Large-$p$ Limit}
+\section{Spectrum and Admissibility for the LPS Quaternions}
   \label{sec:step6bcd}
 
   With the LPS generating set $S_p$ constructed in Section~\ref{sec:step6a},
@@ -1798,12 +1796,16 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \phi_a = \arccos\!\left(\frac{a}{\sqrt{p}}\right).
       \label{eq:mu-lps-su2}
       \end{equation}
-      Schur's lemma makes $T_j$ scalar only when the generating set is a union of
+      Schur's lemma makes $T_j$ scalar when the generating set is a union of
       conjugacy classes, which a finite subset of $\mathrm{SU}(2)$ is not.
-      A computation of the full spectrum of $T_j$ for $p = 5, 13, 17, 29$
-      (\texttt{code/lps\_chain\_check.py}) finds $T_j$ scalar for $j \leq \tfrac{3}{2}$
-      and not scalar for every $j \geq 2$.
-      For $j \geq 2$, $\mu_j$ is therefore the average of the eigenvalues of $T_j$, and
+      Here $\Omega_p$ is invariant under every signed permutation of $(b,c,d)$, so $T_j$
+      commutes with the action of the binary octahedral group $2O$ on $V_j$; since $V_j$ is
+      irreducible under $2O$ exactly for $j \leq \tfrac{3}{2}$, $T_j$ is scalar for
+      $j \leq \tfrac{3}{2}$ at every $p$.
+      For $j \geq 2$ it need not be: a computation of the full spectrum of $T_j$ for
+      $p = 5, 13, 17, 29$ (\texttt{code/lps\_chain\_check.py}) finds $T_j$ not scalar for
+      every $j$ with $2 \leq j \leq \lfloor p/2 \rfloor$.
+      For $j \geq 2$, $\mu_j$ is therefore in general the average of the eigenvalues of $T_j$, and
       $\lambda_j = (p+1) - \mu_j$ below is the corresponding average of $(p+1) - T_j$;
       the values $\lambda_j$ and $A^{\max}_j$ of Steps~6b--6d are these averages.
       For $p = 5$, all six elements of $\Omega_5$ have $a = 1$, so $\phi_a =
@@ -1894,7 +1896,7 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   sectors do not exist, and the positivity of $\mu_{1/2}$ is fixed by the sign
   convention $a > 0$ of $\Omega_p$.
 
-\subsection{The admissibility ratio and the $p \to \infty$ limit}
+\subsection{The admissibility ratio}
   \label{sec:step6d}
 
   Define the admissibility ratio
@@ -1944,8 +1946,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     ($1.749 > 1.456$, $1.613 > 1.294$, $1.416 > 1.237$).
     No bound of the form $R_p \leq (\sqrt{p}+1)/(\sqrt{p}-1)$ therefore holds for these
     ratios.
-    The data show $R_p > 1$ at every prime tested and no trend toward $1$ over
-    $5 \leq p \leq 89$; no limit of $R_p$ as $p \to \infty$ is claimed.
+    The data show $R_p > 1$ at every prime tested and do not establish any trend
+    toward $1$; no limit of $R_p$ as $p \to \infty$ is claimed.
 
 \subsection{Summary and the complete programme}
 \label{sec:step6-summary}
@@ -2024,7 +2026,7 @@ $\Delta(27)$ and $\Sigma(168)$}
     irreducible $3$-dimensional representation; it is not the smallest such group, since the
     tetrahedral rotation group $A_4 \subset \mathrm{SO}(3) \subset \mathrm{SU}(3)$, of
     order~$12$, is another; and $\Sigma(168) = \mathrm{PSL}(2,7)$ is the unique
-    simple group of order~$168$ (the largest finite simple subgroup of $\mathrm{SU}(3)$ with
+    simple group of order~$168$ (the largest finite non-abelian simple subgroup of $\mathrm{SU}(3)$ with
     a faithful $3$-dimensional representation).
     These are statements about finite subgroups of $\mathrm{SU}(3)$; no identification of
     $\mathrm{SU}(3)$ with a colour group of the programme is used or implied.
