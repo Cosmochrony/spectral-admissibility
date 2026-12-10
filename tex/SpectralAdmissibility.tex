@@ -47,8 +47,8 @@ that the same envelope $A_n^{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ coincides w
 exact saturation boundary, demonstrating structural stability beyond the
 perturbative regime.
 
-The analysis is extended to the binary icosahedral group $2I$, the largest finite
-subgroup of $\mathrm{SU}(2)$, where the same admissibility envelope generates
+The analysis is extended to the binary icosahedral group $2I$, the largest of the
+exceptional (binary polyhedral) finite subgroups of $\mathrm{SU}(2)$, where the same admissibility envelope generates
 a four-level hierarchy across spin sectors with contrast $\sqrt{14/9}$.
 Together these results provide explicit realizations of spectral admissibility
 along the chain
@@ -56,9 +56,9 @@ along the chain
   Q_8 \subset 2I \subset \mathrm{SU}(2).
 \]
 
-The analysis is further extended to the $\mathrm{SU}(3)$ chain, following the exact parallel
-structure.
-On the minimal $\mathrm{SU}(3)$-type group $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$, the
+The analysis is further extended to two finite subgroups of $\mathrm{SU}(3)$, following the
+parallel structure.
+On the Heisenberg group $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$, the
 tracelessness mechanism produces $\mu_{\mathbf{3}} = 0$ for the Weil representation, establishing
 the structural anchor of the $\mathrm{SU}(3)$ hierarchy.
 On the group $\Sigma(168) = \mathrm{PSL}(2,7)$ of order~$168$, the analogue of $2I$ for
@@ -80,8 +80,8 @@ the $\mathrm{SU}(3)$ counterpart of the golden-ratio identity on $2I$.
 
 More generally, the results show that bounded substrate capacity can act as a
 purely spectral filter favouring low-lying non-abelian sectors of relational
-dynamics, and that this mechanism operates uniformly across the $\mathrm{SU}(2)$
-and $\mathrm{SU}(3)$ chains.
+dynamics, and that this mechanism operates uniformly across the finite subgroups of
+$\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ studied.
 
 \medskip
 \noindent\textbf{Keywords:} Spectral graph theory, Cayley graphs, Representation theory,
@@ -1132,10 +1132,12 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \end{equation}
     where $2I$ is the binary icosahedral group of order $120$.
 
-    The asymptotic step is provided by the Ramanujan graphs of
-    Lubotzky, Phillips, and Sarnak~\cite{LPS1988}, which are Cayley graphs of
-    $\mathrm{SL}(2,\mathbb{F}_p)$ designed to approximate $S^3$ with near-optimal
-    spectral gap.
+    Section~\ref{sec:step6a} then turns to a different family, the Ramanujan graphs of
+    Lubotzky, Phillips, and Sarnak~\cite{LPS1988}: Cayley graphs of
+    $\mathrm{PSL}(2,\mathbb{F}_q)$ or $\mathrm{PGL}(2,\mathbb{F}_q)$ with optimal spectral gap
+    for their degree.
+    These groups are not subgroups of $\mathrm{SU}(2)$ and do not extend the
+    chain~\eqref{eq:inclusion-chain}.
 
   \subsection{Physical interpretation}
     \label{sec:step4-physics}
@@ -1164,8 +1166,10 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     The binary icosahedral group $2I$ is the double cover of the icosahedral
     rotation group $A_5 \cong \mathrm{PSL}(2,\mathbb{F}_5)$, and has order
     $|2I| = 120$.
-    It is the largest finite subgroup of $\mathrm{SU}(2)$ and sits in the
-    inclusion chain
+    It is the largest of the three exceptional (binary polyhedral) finite subgroups of
+    $\mathrm{SU}(2)$, the others being the binary tetrahedral and octahedral groups; the cyclic
+    and dicyclic subgroups of $\mathrm{SU}(2)$ have unbounded order.
+    It sits in the inclusion chain
     \begin{equation}
       Q_8 \subset 2I \subset \mathrm{SU}(2),
       \label{eq:chain}
@@ -1404,24 +1408,26 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
 \section{Generating Set for the LPS Family}
   \label{sec:step6a}
 
-  The spectral admissibility programme follows the chain
-  \begin{equation}
-    Q_8
-    \;\longrightarrow\;
-    2I
-    \;\longrightarrow\;
-    \mathrm{SL}(2,\mathbb{F}_p)
-    \;\xrightarrow{\;p \to \infty\;}
-    \mathrm{SU}(2),
-    \label{eq:chain-6a}
-  \end{equation}
-  where the final arrow denotes local spectral convergence toward the
-  $S^3$ Laplacian.
-  The first concrete step of the third stage is an explicit symmetric
-  generating set whose structural role is analogous to the order-4
-  generators of $Q_8$ and the order-10 generators of $2I$.
-  This section constructs such a set via the Lubotzky--Phillips--Sarnak
-  (LPS) construction~\cite{LPS1988}.
+  Steps~1--5 treat the inclusions $Q_8 \subset 2I \subset \mathrm{SU}(2)$.
+  Step~6 turns to a different family of finite groups, those of the
+  Lubotzky--Phillips--Sarnak (LPS) Ramanujan graphs~\cite{LPS1988}, which are Cayley graphs
+  of $\mathrm{PSL}(2,\mathbb{F}_q)$ or $\mathrm{PGL}(2,\mathbb{F}_q)$.
+  These groups do not continue the inclusion chain.
+  For every $q$, $Q_8$ does not embed in $\mathrm{PSL}(2,\mathbb{F}_q)$, whose Sylow
+  $2$-subgroups are dihedral (possibly Klein four-groups) for odd $q$ and elementary abelian
+  for even $q$; hence $2I \supset Q_8$ does not embed either.
+  The group $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$ embeds in $\mathrm{SL}(2,\mathbb{F}_q)$, and
+  its image $A_5$ in $\mathrm{PSL}(2,\mathbb{F}_q)$, only for $q \equiv 0, \pm 1 \pmod{10}$;
+  for the field $q = 17$ of the pair $(p,q) = (13,17)$ tabulated below, even $A_5$ is absent.
+  An exhaustive search over the primes $q \leq 31$ (\texttt{code/lps\_chain\_check.py})
+  confirms these statements.
+  Nor do the LPS graphs approximate $S^3$: as $q \to \infty$ at fixed $p$ they converge
+  locally to the $(p+1)$-regular tree (Section~\ref{sec:step6b}).
+  What the LPS family shares with Steps~4 and~5 is the integer quaternion data that define
+  its generators.
+  The first step is therefore an explicit symmetric generating set whose structural role is
+  analogous to the order-4 generators of $Q_8$ and the order-10 generators of $2I$.
+  This section constructs it via the LPS construction~\cite{LPS1988}.
 
 % ------------------------------------------------------------
   \subsection{The groups and their sizes}
@@ -1437,7 +1443,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \label{eq:PSL2-order}
     \end{equation}
     As $q \to \infty$ with $p$ fixed, the group grows without bound and the
-    Cayley graph approximates the geometry of $S^3$ progressively more finely.
+    Cayley graphs converge locally to the $(p+1)$-regular tree
+    (Section~\ref{sec:step6b}), not to a discretisation of $S^3$.
 
     \medskip
     \begin{center}
@@ -1537,8 +1544,10 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \end{definition}
 
     The set $S_p$ is symmetric ($g \in S_p \Rightarrow g^{-1} \in S_p$)
-    because $(-a,-b,-c,-d) \in \Omega_p$ whenever $(a,b,c,d) \in \Omega_p$,
-    and $g_{(-a,-b,-c,-d)} = g_{(a,b,c,d)}^{-1}$.
+    because $(a,-b,-c,-d) \in \Omega_p$ whenever $(a,b,c,d) \in \Omega_p$,
+    and $g_{(a,-b,-c,-d)} = g_{(a,b,c,d)}^{-1}$: the conjugate quaternion has the same
+    norm $p$, and $\Phi_q$ is multiplicative, so the product of the two matrices is
+    $r^{-2} p\, I = I$ in $\mathrm{SL}(2,\mathbb{F}_q)$.
     The Cayley graph $X^{p,q} = \mathrm{Cay}(\mathrm{PSL}(2,\mathbb{F}_q), S_p)$
     is therefore undirected and the associated Laplacian self-adjoint.
 
@@ -1553,7 +1562,7 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \begin{table}[h]
       \centering
       \renewcommand{\arraystretch}{1.3}
-      \caption{Parallel structure of generating sets across the programme chain.}
+      \caption{Parallel structure of generating sets for $Q_8$, $2I$ and the LPS family.}
       \label{tab:gensets}
       \small
       \begin{tabular}{p{0.26\textwidth}p{0.16\textwidth}p{0.42\textwidth}l}
@@ -1698,11 +1707,11 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     $j$, pushing $\lambda_j$ upward and the admissibility window
     $A^{\max}_j$ downward for large spin.
 
-    The central prediction of Step~6 is that this hierarchy extends to all
-    members of the LPS family: for every $p$, the spin-$\tfrac{1}{2}$ sector
-    remains the most admissible.
-    This is established numerically in Steps~6b--6d and summarised in
-    Section~\ref{sec:step6bcd}.
+    The question of Step~6 is whether this hierarchy extends to the LPS
+    generating sets.
+    Steps~6b--6d test it on the $\mathrm{SU}(2)$ averages of
+    Section~\ref{sec:step6b}, for the primes $p \leq 109$; this is a statement about
+    those averages, not about the spectrum of the graphs $X^{p,q}$.
 
 % ------------------------------------------------------------
   \subsection{Summary}
@@ -1720,9 +1729,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \item \emph{Ramanujan.} The non-trivial spectral gap
       satisfies~\eqref{eq:ramanujan-gap} exactly, ensuring the
       admissibility envelope is well-controlled for all $q$.
-      \item \emph{Structurally analogous.} $S_p$ is the natural continuation
-      of the order-4 generators of $Q_8$ and the order-10 generators of
-      $2I$ along the chain~\eqref{eq:chain-6a}.
+      \item \emph{Structurally analogous.} $S_p$ plays, for the LPS family, the
+      role that the order-4 generators play for $Q_8$ and the order-10 generators
+      for $2I$; the groups themselves are not nested.
       \item \emph{Structurally analogous to Step~5.}
       The $p = 5$ integer quaternion data $\Omega_5$ are the same norm-5
       quaternions used in $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$.
@@ -1745,16 +1754,19 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   With the LPS generating set $S_p$ constructed in Section~\ref{sec:step6a},
   the next three sub-steps carry out the spectral computation explicitly.
 
-  \subsection{Character computation in the $\mathrm{SU}(2)$ limit}
+  \subsection{Character computation for the LPS quaternions in $\mathrm{SU}(2)$}
     \label{sec:step6b}
 
     As $q \to \infty$ with $p$ fixed, the Cayley graph $X^{p,q}$ converges
     locally to the $(p+1)$-regular tree, and its spectral measure converges
     to the Kesten--McKay measure supported on $[(\sqrt{p}-1)^2,(\sqrt{p}+1)^2]$.
-    In this limit the individual eigenvalues fill the interval densely, and
-    the natural spectral sectors are labelled by the $\mathrm{SU}(2)$ spin
-    $j \in \{0, \tfrac{1}{2}, 1, \tfrac{3}{2}, \ldots\}$, exactly as in the
-    $Q_8$ and $2I$ analyses.
+    This limit carries no $\mathrm{SU}(2)$ structure.
+    The computation below is therefore not a limit of the spectrum of $X^{p,q}$.
+    It treats the normalised LPS quaternions as elements of $\mathrm{SU}(2)$ and
+    computes, in each spin-$j$ representation $V_j$, the average eigenvalue of the
+    operator $T_j = \sum_{g} \pi_j(g)$ on $V_j$.
+    Half-integer $j$ are not representations of $\mathrm{PSL}(2,\mathbb{F}_q)$, since
+    $-I$ acts on them as $-1$.
 
     \paragraph{LPS generators as $\mathrm{SU}(2)$ elements.}
       Each $(a,b,c,d) \in \Omega_p$ defines a unit quaternion
@@ -1776,9 +1788,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \label{eq:lps-chi}
       \end{equation}
 
-    \paragraph{Adjacency eigenvalue.}
-      Applying Schur's formula~\eqref{eq:coherence} in the $\mathrm{SU}(2)$
-      interpretation,
+    \paragraph{Average adjacency value.}
+      Taking the trace of $T_j$ on $V_j$ and dividing by $\dim V_j = 2j+1$
+      gives the average adjacency value
     \begin{equation}
       \mu_j = \frac{1}{2j+1}\sum_{(a,b,c,d)\in\Omega_p}
       \frac{\sin\!\bigl((2j+1)\phi_{a}\bigr)}{\sin\phi_{a}},
@@ -1786,6 +1798,14 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \phi_a = \arccos\!\left(\frac{a}{\sqrt{p}}\right).
       \label{eq:mu-lps-su2}
       \end{equation}
+      Schur's lemma makes $T_j$ scalar only when the generating set is a union of
+      conjugacy classes, which a finite subset of $\mathrm{SU}(2)$ is not.
+      A computation of the full spectrum of $T_j$ for $p = 5, 13, 17, 29$
+      (\texttt{code/lps\_chain\_check.py}) finds $T_j$ scalar for $j \leq \tfrac{3}{2}$
+      and not scalar for every $j \geq 2$.
+      For $j \geq 2$, $\mu_j$ is therefore the average of the eigenvalues of $T_j$, and
+      $\lambda_j = (p+1) - \mu_j$ below is the corresponding average of $(p+1) - T_j$;
+      the values $\lambda_j$ and $A^{\max}_j$ of Steps~6b--6d are these averages.
       For $p = 5$, all six elements of $\Omega_5$ have $a = 1$, so $\phi_a =
   \phi_5 \equiv \arccos(1/\sqrt{5})$ uniformly, and
     \begin{equation}
@@ -1810,10 +1830,12 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
         $3$            & $0.953$  & $5.047$                 & $0.445$                                    \\
         \hline
       \end{tabular}
-      \caption{LPS spectrum in the $\mathrm{SU}(2)$ limit for $p = 5$
+      \caption{$\mathrm{SU}(2)$ averages for the normalised LPS quaternions, $p = 5$
         ($|S| = 6$, $\phi_5 = \arccos(1/\!\sqrt{5})$).
-        The spin-$\tfrac{1}{2}$ sector has the smallest non-trivial Laplacian
-        eigenvalue and the largest admissibility window.}
+        For $j \leq \tfrac{3}{2}$ the values are eigenvalues of $T_j$; for $j \geq 2$ they
+        are averages (at $j = 2$ the spectrum of $T_2$ spans $[-2.96, 2.16]$).
+        The spin-$\tfrac{1}{2}$ sector has the smallest value of $\lambda_j$ and the
+        largest window $A^{\max}_j$.}
       \label{tab:lps-spectrum-p5}
       \end{table}
 
@@ -1830,11 +1852,13 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       $\lambda_{1/2} = (p+1) - \mu_{1/2}$ with
       $\mu_{1/2} = \sum_{(a,b,c,d)\in\Omega_p} \cos(\phi_a)
       = \sum_{(a,b,c,d)\in\Omega_p} a/\sqrt{p}$.
+      This value is positive because $\Omega_p$ imposes $a > 0$; the sign convention
+      of $\Omega_p$ fixes the sign of $\mu_{1/2}$.
 
 \subsection{Admissibility envelope for the LPS family}
   \label{sec:step6c}
 
-  The Laplacian eigenvalue and admissibility window for each spin-$j$ sector
+  The average Laplacian value and admissibility window for each spin-$j$ sector
   follow directly from~\eqref{eq:mu-lps-su2}:
   \begin{equation}
     \lambda_j = (p+1) - \mu_j,
@@ -1843,12 +1867,13 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \label{eq:Amax-lps}
   \end{equation}
   The numerical computation summarised in Table~\ref{tab:lps-chain} establishes
-  the following result for all $p$ tested.
+  the following result for the $\mathrm{SU}(2)$ averages, for all $p$ tested.
 
   \begin{proposition}[Spin-$\tfrac{1}{2}$ dominance in the LPS family]
     \label{prop:lps-hierarchy}
     For the LPS generating set $S_p$ treated as elements of $\mathrm{SU}(2)$
-    via~\eqref{eq:lps-su2-element}, the spin-$\tfrac{1}{2}$ sector satisfies
+    via~\eqref{eq:lps-su2-element}, with $\lambda_j$ the averages
+    of~\eqref{eq:mu-lps-su2}, the spin-$\tfrac{1}{2}$ sector satisfies
     \begin{equation}
       \lambda_{1/2} < \lambda_j \quad \forall\, j > \tfrac{1}{2},
       \label{eq:lps-ordering}
@@ -1859,23 +1884,29 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   \end{proposition}
 
   \noindent
-  This extends the result of Steps~1--5 to the full LPS family:
-  the spin-$\tfrac{1}{2}$ advantage is not an artefact of small finite groups
-  but a persistent structural property of the LPS generating mechanism.
+  The check covers every $j$: since $|\chi_j(\phi)| \leq 1/\sin\phi$, one has
+  $|\mu_j| \leq B_p/(2j+1)$ with $B_p = \sum_{\Omega_p} 1/\sin\phi_a$, so
+  $\lambda_j > \lambda_{1/2}$ whenever $2j+1 > B_p/\mu_{1/2}$, and the finitely many
+  smaller $j$ are computed directly (\texttt{code/lps\_chain\_check.py}).
+  The proposition concerns the $\mathrm{SU}(2)$ averages of the LPS quaternions at the
+  primes tested.
+  It does not concern the spectrum of the graphs $X^{p,q}$, on which half-integer
+  sectors do not exist, and the positivity of $\mu_{1/2}$ is fixed by the sign
+  convention $a > 0$ of $\Omega_p$.
 
 \subsection{The admissibility ratio and the $p \to \infty$ limit}
   \label{sec:step6d}
 
   Define the admissibility ratio
   \begin{equation}
-    R_p = \frac{A^{\max}_{1/2}}{A^{\max}_{j_{\max}}}
-    = \sqrt{\frac{\lambda_{j_{\max}}}{\lambda_{1/2}}},
+    R_p = \frac{A^{\max}_{1/2}}{\min_{j} A^{\max}_{j}}
+    = \sqrt{\frac{\max_{j} \lambda_{j}}{\lambda_{1/2}}},
     \qquad
-    j_{\max} = \left\lfloor \frac{p}{2} \right\rfloor,
+    \tfrac{1}{2} < j \leq \left\lfloor \frac{p}{2} \right\rfloor,
     \label{eq:ratio-lps}
   \end{equation}
-  measuring the contrast between the most and least admissible sectors.
-  Table~\ref{tab:lps-chain} collects $R_p$ along the full chain.
+  measuring the contrast between the most and least admissible sectors in this range.
+  Table~\ref{tab:lps-chain} collects $R_p$ together with the ratios of $Q_8$ and $2I$.
 
   \begin{table}[h]
     \centering
@@ -1894,65 +1925,27 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       LPS $p = 89$ & 90    & 47.388          & 94.993           & $1.416$                     \\
       \hline
     \end{tabular}
-    \caption{Admissibility ratio $R$ along the chain
-      $Q_8 \subset 2I \subset \mathrm{SU}(2)$ and for the LPS family.
-      The ratio $R > 1$ in all cases, confirming that the spin-$\tfrac{1}{2}$
-      sector is always strictly the most admissible.
-      For the LPS family $R$ oscillates but remains bounded by the Ramanujan
-      bound (Proposition~\ref{prop:ramanujan-R}).}
+    \caption{Admissibility ratio $R$ on $Q_8$ and $2I$ (graph eigenvalues) and for the
+      LPS quaternions ($\mathrm{SU}(2)$ averages of Section~\ref{sec:step6b},
+      $\lambda_{\max}$ the largest $\lambda_j$ for $\tfrac{1}{2} < j \leq \lfloor p/2 \rfloor$).
+      The ratio $R > 1$ in every case listed.
+      For the LPS family $R$ is not bounded by the Ramanujan window: it exceeds
+      $(\sqrt{p}+1)/(\sqrt{p}-1)$ for $p = 29, 61, 89$.}
     \label{tab:lps-chain}
   \end{table}
 
-  \paragraph{Ramanujan bound on $R_p$.}
-    The Ramanujan property of $X^{p,q}$ gives uniform control on both ends
-    of the spectrum.
-
-    \begin{proposition}[Ramanujan bound on the admissibility ratio]
-      \label{prop:ramanujan-R}
-      For any Ramanujan graph of degree $d = p+1$, the non-trivial Laplacian
-      eigenvalues satisfy
-      \begin{equation}
-        \left(\sqrt{p} - 1\right)^2 \;\leq\; \lambda \;\leq\; \left(\sqrt{p}+1\right)^2.
-        \label{eq:ramanujan-window}
-      \end{equation}
-      Consequently,
-      \begin{equation}
-        1 \;<\; R_p \;\leq\; \frac{\sqrt{p}+1}{\sqrt{p}-1}.
-        \label{eq:ramanujan-R-bound}
-      \end{equation}
-    \end{proposition}
-
-    \begin{proof}
-      The lower bound on $\lambda$ is the Alon--Boppana theorem; saturation for
-      Ramanujan graphs is the LPS result~\cite{LPS1988}.
-      The upper bound on $R_p$ follows by taking the ratio of the extreme values.
-      The strict lower bound $R_p > 1$ is Proposition~\ref{prop:lps-hierarchy}.
-    \end{proof}
-
-  \paragraph{Asymptotic behaviour.}
-    As $p \to \infty$, the Ramanujan bound gives
-    \begin{equation}
-      \frac{\sqrt{p}+1}{\sqrt{p}-1}
-      = 1 + \frac{2}{\sqrt{p}-1}
-      \;\xrightarrow{p\to\infty}\; 1.
-      \label{eq:R-bound-limit}
-    \end{equation}
-    Since $R_p > 1$ for all finite $p$ and the upper bound tends to $1$, the
-    ratio $R_p$ is squeezed toward $1$ from above.
-    The numerical data in Table~\ref{tab:lps-chain} are consistent with this
-    behaviour, with $R_p$ oscillating in the interval $(1, 1.75)$ for the range
-    $5 \leq p \leq 89$.
-
-    This limiting behaviour has a transparent geometric interpretation.
-    In the $\mathrm{SU}(2) \cong S^3$ continuum, the Laplacian spectrum is
-    $\ell(\ell+2)$ with uniform spectral density: there is no preferred spin
-    sector, and the admissibility ratio is $R = 1$.
-    The LPS hierarchy is a finite-group effect that reflects the discrete
-    structure of the generating set.
-    As $p$ grows, the graph becomes a progressively finer approximation to
-    $S^3$, and the hierarchy attenuates accordingly.
-    The spin-$\tfrac{1}{2}$ advantage persists at every finite stage but is
-    reabsorbed into the continuous symmetry in the limit.
+  \paragraph{No Ramanujan bound on $R_p$.}
+    The Ramanujan window $(\sqrt{p}-1)^2 \leq \lambda \leq (\sqrt{p}+1)^2$ constrains
+    the non-trivial eigenvalues of the graphs $X^{p,q}$~\cite{LPS1988}.
+    It does not constrain the $\mathrm{SU}(2)$ averages $\lambda_j$.
+    For $p = 17$ and $p = 29$, $\lambda_{1/2} = 7.814$ and $11.059$ lie below the lower
+    ends $9.754$ and $19.230$ of the window, and the values of $R_p$ in
+    Table~\ref{tab:lps-chain} exceed $(\sqrt{p}+1)/(\sqrt{p}-1)$ for $p = 29$, $61$ and $89$
+    ($1.749 > 1.456$, $1.613 > 1.294$, $1.416 > 1.237$).
+    No bound of the form $R_p \leq (\sqrt{p}+1)/(\sqrt{p}-1)$ therefore holds for these
+    ratios.
+    The data show $R_p > 1$ at every prime tested and no trend toward $1$ over
+    $5 \leq p \leq 89$; no limit of $R_p$ as $p \to \infty$ is claimed.
 
 \subsection{Summary and the complete programme}
 \label{sec:step6-summary}
@@ -1969,15 +1962,15 @@ $Q_8$ and the order-10 classes for $2I$.
 
 \medskip
 \noindent\textbf{6b.}
-In the $\mathrm{SU}(2)$ limit, the adjacency eigenvalue
+For the LPS quaternions viewed in $\mathrm{SU}(2)$, the average adjacency value
 $\mu_j$ is computed by the character formula~\eqref{eq:mu-lps-su2},
 using the SU(2) characters evaluated at the angle $\phi_a =
 \arccos(a/\sqrt{p})$ determined by each generator.
 
 \medskip
 \noindent\textbf{6c.}
-The spin-$\tfrac{1}{2}$ sector carries the smallest non-trivial
-Laplacian eigenvalue $\lambda_{1/2}$ and hence the largest admissibility
+The spin-$\tfrac{1}{2}$ sector carries the smallest average
+$\lambda_{1/2}$ and hence the largest admissibility
 window $A^{\max}_{1/2}$, for every $p$ examined
 (Proposition~\ref{prop:lps-hierarchy}).
 This is the LPS analogue of the $\mu_{\rho_4} = 0$ result on $Q_8$ and the
@@ -1985,43 +1978,26 @@ golden-ratio identity on $2I$.
 
 \medskip
 \noindent\textbf{6d.}
-The admissibility ratio $R_p > 1$ for all finite $p$, bounded above by the
-Ramanujan window $({\sqrt{p}+1})/({\sqrt{p}-1})$
-(Proposition~\ref{prop:ramanujan-R}).
-As $p \to \infty$, $R_p \to 1$: the hierarchy persists at every finite
-stage but is reabsorbed into the continuous $S^3$ symmetry in the limit.
+The admissibility ratio $R_p > 1$ at every prime tested ($5 \leq p \leq 89$).
+It is not bounded by the Ramanujan window $({\sqrt{p}+1})/({\sqrt{p}-1})$,
+and no limit as $p \to \infty$ is claimed.
 
 \medskip
-The complete chain of results is
-\begin{equation}
-  \underbrace{\sqrt{\tfrac{4}{3}}}_{\displaystyle Q_8}
-  \;\longrightarrow\;
-  \underbrace{\sqrt{\tfrac{14}{9}}}_{\displaystyle 2I}
-  \;\longrightarrow\;
-  \underbrace{R_p \in (1,\,(\sqrt{p}+1)/(\sqrt{p}-1))}_{\displaystyle
-  \mathrm{LPS},\; p \to \infty}
-  \;\longrightarrow\;
-  1,
-  \label{eq:ratio-sequence}
-\end{equation}
-where the final value $1$ corresponds to the continuous $\mathrm{SU}(2)
-\cong S^3$ geometry with no preferred spin sector.
+The measured ratios are $\sqrt{4/3}$ on $Q_8$, $\sqrt{14/9}$ on $2I$, and the
+values of Table~\ref{tab:lps-chain} for the LPS quaternions.
+They are not terms of one sequence: $Q_8$ and $2I$ are nested subgroups of
+$\mathrm{SU}(2)$, whereas the LPS values come from a different family, and no
+continuum limit is derived.
 
 \medskip
 \noindent\textbf{Physical interpretation.}
-The bounded-flux constraint acts as a spectral filter that favours the
-spin-$\tfrac{1}{2}$ sector at every finite level of the chain.
-The filter is strongest for the smallest groups (large $R$) and weakens
-as the substrate grows toward the $S^3$ continuum.
-In the limit, the full rotational symmetry of $S^3$ is restored and the
-filter disappears — consistently with the expectation that a continuous
-relational substrate admits all spin sectors on equal terms.
-The discrete hierarchy is therefore not a defect of the finite
-approximations but a genuine structural feature of the bounded-flux
-mechanism at finite resolution.
+On each case studied, the bounded-flux constraint acts as a spectral filter
+that favours the spin-$\tfrac{1}{2}$ sector (tied with spin~$\tfrac{3}{2}$ on $2I$).
+Whether and how this filter weakens toward a continuum is not established
+by these results.
   % <<< End input: 10-step6bcd/step6bcd.tex
   % >>> Begin input: 11-conclusion/conclusion.tex
-\section{Spectral Admissibility on the $\mathrm{SU}(3)$ Chain:
+\section{Spectral Admissibility on Finite Subgroups of $\mathrm{SU}(3)$:
 $\Delta(27)$ and $\Sigma(168)$}
   \label{sec:su3-chain}
 
@@ -2029,19 +2005,25 @@ $\Delta(27)$ and $\Sigma(168)$}
     \label{sec:su3-intro}
 
     The spectral admissibility analysis of Sections~\ref{sec:step5}--\ref{sec:step6bcd}
-    identified, along the chain $Q_8 \subset 2I \subset \mathrm{PSL}(2,\mathbb{F}_q)$, a
-    uniform mechanism by which the bounded-flux constraint selects the lowest-dimensional
+    identified, on $Q_8 \subset 2I \subset \mathrm{SU}(2)$ and for the $\mathrm{SU}(2)$
+    averages of the LPS quaternions, a uniform mechanism by which the bounded-flux constraint selects the lowest-dimensional
     non-abelian representation.
-    This section carries out the exact parallel programme for $\mathrm{SU}(3)$.
+    This section carries out the parallel programme for $\mathrm{SU}(3)$.
 
-    The analogue of the $\mathrm{SU}(2)$ inclusion chain is
+    The $\mathrm{SU}(3)$ counterpart studied here is a pair of finite subgroups,
     \begin{equation}
-      \Delta(27) \;\subset\; \Sigma(168) \;\subset\; \mathrm{SU}(3),
+      \Delta(27) \;\subset\; \mathrm{SU}(3),
+      \qquad
+      \Sigma(168) \;\subset\; \mathrm{SU}(3),
       \label{eq:su3-chain}
     \end{equation}
-    where $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$ is the Heisenberg group over
-    $\mathbb{F}_3$ (the minimal non-abelian subgroup of $\mathrm{SU}(3)$ with a faithful
-    $3$-dimensional representation) and $\Sigma(168) = \mathrm{PSL}(2,7)$ is the unique
+    which, unlike $Q_8 \subset 2I$, are not nested: $|\Delta(27)| = 27$ does not divide
+    $|\Sigma(168)| = 168$.
+    Here $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$ is the Heisenberg group over
+    $\mathbb{F}_3$, a non-abelian finite subgroup of $\mathrm{SU}(3)$ with a faithful
+    irreducible $3$-dimensional representation; it is not the smallest such group, since the
+    tetrahedral rotation group $A_4 \subset \mathrm{SO}(3) \subset \mathrm{SU}(3)$, of
+    order~$12$, is another; and $\Sigma(168) = \mathrm{PSL}(2,7)$ is the unique
     simple group of order~$168$ (the largest finite simple subgroup of $\mathrm{SU}(3)$ with
     a faithful $3$-dimensional representation).
     These are statements about finite subgroups of $\mathrm{SU}(3)$; no identification of
@@ -2057,10 +2039,10 @@ $\Delta(27)$ and $\Sigma(168)$}
       \renewcommand{\arraystretch}{1.3}
       \begin{tabular}{lll}
         \hline
-        Role & $\mathrm{SU}(2)$ chain & $\mathrm{SU}(3)$ chain \\
+        Role & $\mathrm{SU}(2)$ chain & $\mathrm{SU}(3)$ subgroups \\
         \hline
-        Minimal prototype & $Q_8$ (order 8) & $\Delta(27)$ (order 27) \\
-        Intermediate group & $2I$ (order 120) & $\Sigma(168)$ (order 168) \\
+        First case & $Q_8$ (order 8) & $\Delta(27)$ (order 27) \\
+        Second case & $2I$ (order 120) & $\Sigma(168)$ (order 168) \\
         Target Lie group & $\mathrm{SU}(2)$ & $\mathrm{SU}(3)$ \\
         Faithful rep dimension & $2$ & $3$ \\
         Structural anchor & $\mu_{\rho_4} = 0$ (Pauli tracelessness) & $\mu_{\mathbf{3}} = 0$
@@ -2069,12 +2051,13 @@ $\Delta(27)$ and $\Sigma(168)$}
         = 1$ for $g \in C_4$ \\
         \hline
       \end{tabular}
-      \caption{Structural analogy between the $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ spectral
-      admissibility chains.}
+      \caption{Structural analogy between the $\mathrm{SU}(2)$ chain and the two
+      $\mathrm{SU}(3)$ subgroups ($2I$ contains $Q_8$; $\Sigma(168)$ does not contain
+      $\Delta(27)$).}
       \label{tab:su2-su3-analogy}
     \end{table}
 
-  \subsection{$\Delta(27)$ as minimal $\mathrm{SU}(3)$ prototype}
+  \subsection{$\Delta(27)$ as first $\mathrm{SU}(3)$ case}
     \label{sec:delta27}
 
     \subsubsection{Group structure and representations}
@@ -2373,7 +2356,7 @@ $\Delta(27)$ and $\Sigma(168)$}
       \approx 1.309.
       \label{eq:R-sigma168}
     \end{equation}
-    The complete picture, combining both the $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ chains,
+    The complete picture, combining the $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ cases,
     is summarised in Table~\ref{tab:full-chain}.
 
     \begin{table}[h]
@@ -2381,7 +2364,7 @@ $\Delta(27)$ and $\Sigma(168)$}
       \renewcommand{\arraystretch}{1.3}
       \begin{tabular}{llccc}
         \hline
-        Group & Chain & $d$ & $\lambda_{\min}$ & $R$ \\
+        Group & Subgroup of & $d$ & $\lambda_{\min}$ & $R$ \\
         \hline
         $Q_8$ & $\mathrm{SU}(2)$ & 6  & 6  & $\sqrt{4/3} \approx 1.155$ \\
         $2I$  & $\mathrm{SU}(2)$ & 24 & 18 & $\sqrt{14/9} \approx 1.247$ \\
@@ -2390,8 +2373,8 @@ $\Delta(27)$ and $\Sigma(168)$}
         $\Sigma(168)$ & $\mathrm{SU}(3)$ & 42 & 28 & $\sqrt{12/7} \approx 1.309$ \\
         \hline
       \end{tabular}
-      \caption{Admissibility ratio $R$ across the $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$
-      chains.
+      \caption{Admissibility ratio $R$ for the finite subgroups of $\mathrm{SU}(2)$ and
+      $\mathrm{SU}(3)$ studied.
       For $\Delta(27)$, the ratio is labelled ``degenerate'' because the Weil pair ties
       with six abelian sectors at $\lambda = 6$.
       For $\Sigma(168)$, the ratio is strict.}
@@ -2401,20 +2384,21 @@ $\Delta(27)$ and $\Sigma(168)$}
 \section{Conclusion}
   \label{sec:conclusion}
 
-  This note has carried out the spectral admissibility programme on two parallel
-  inclusion chains,
+  This note has carried out the spectral admissibility programme on the inclusion chain
   \begin{equation}
-    Q_8 \;\subset\; 2I \;\subset\; \mathrm{PSL}(2,\mathbb{F}_q)
-    \;\xrightarrow{\;p,q\to\infty\;}
-    \mathrm{SU}(2)
+    Q_8 \;\subset\; 2I \;\subset\; \mathrm{SU}(2),
     \label{eq:chain-conclusion}
   \end{equation}
-  and
+  on the LPS family of Ramanujan Cayley graphs of $\mathrm{PSL}(2,\mathbb{F}_q)$ or
+  $\mathrm{PGL}(2,\mathbb{F}_q)$, whose generators are integer quaternions (a different
+  family, not a continuation of the chain), and on two finite subgroups of $\mathrm{SU}(3)$,
   \begin{equation}
-    \Delta(27) \;\subset\; \Sigma(168) \;\subset\; \mathrm{SU}(3),
+    \Delta(27) \;\subset\; \mathrm{SU}(3),
+    \qquad
+    \Sigma(168) \;\subset\; \mathrm{SU}(3),
     \label{eq:chain-su3-conclusion}
   \end{equation}
-  producing six families of results at progressively larger scales.
+  which are not nested, producing six families of results.
 
   \paragraph{Steps 1--3 ($Q_8$).}
     On the Cayley graph $\Gamma(Q_8, \{\pm i, \pm j, \pm k\})$, the
@@ -2458,28 +2442,23 @@ $\Delta(27)$ and $\Sigma(168)$}
     $p \equiv 1 \pmod 4$, an explicit symmetric generating set $S_p \subset
 \mathrm{PSL}(2,\mathbb{F}_q)$ of cardinality $p+1$ defined by the
     four-square decomposition of $p$.
-    The resulting Cayley graphs $X^{p,q}$ are Ramanujan, and their spectral
-    measure converges to the $S^3$ Laplacian as $q \to \infty$.
+    The resulting Cayley graphs $X^{p,q}$ are Ramanujan, and they converge locally
+    to the $(p+1)$-regular tree as $q \to \infty$.
 
-    The character computation in the $\mathrm{SU}(2)$ limit shows that the
-    spin-$\tfrac{1}{2}$ sector retains the smallest non-trivial Laplacian
-    eigenvalue for every prime $p$ examined, establishing the hierarchy
+    The character computation for the LPS quaternions viewed in $\mathrm{SU}(2)$
+    shows that the spin-$\tfrac{1}{2}$ sector has the smallest average $\lambda_j$
+    for every prime $p \leq 109$ examined, establishing the hierarchy
     \begin{equation}
       \lambda_{1/2} < \lambda_j \quad \forall\, j > \tfrac{1}{2}
       \label{eq:lps-hierarchy-concl}
     \end{equation}
-    as a persistent structural feature of the LPS generating mechanism.
-    The admissibility ratio satisfies
-    \begin{equation}
-      1 \;<\; R_p \;\leq\; \frac{\sqrt{p}+1}{\sqrt{p}-1}
-      \;\xrightarrow{p\to\infty}\; 1,
-      \label{eq:Rp-concl}
-    \end{equation}
-    where the upper bound is the Ramanujan constraint and the lower bound
-    reflects Proposition~\ref{prop:lps-hierarchy}.
+    for these $\mathrm{SU}(2)$ averages; it is not a statement about the spectrum of
+    $X^{p,q}$.
+    The admissibility ratio $R_p$ exceeds $1$ at every prime tested, is not bounded by
+    the Ramanujan window, and has no limit claimed as $p \to \infty$.
 
   \paragraph{Step~7 ($\Delta(27)$ and $\Sigma(168)$).}
-    The $\mathrm{SU}(3)$ chain produces exact parallels of Steps~4 and~5.
+    The two $\mathrm{SU}(3)$ subgroups produce parallels of Steps~4 and~5.
     On $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$, the character sum
     $\mu_{\mathbf{3}} = 0$ establishes the $\mathrm{SU}(3)$ structural anchor via
     the Weil tracelessness identity; however, the hierarchy is degenerate (six abelian
@@ -2502,66 +2481,43 @@ $\Delta(27)$ and $\Sigma(168)$}
     $\lambda_{1/2} = \lambda_{3/2}$ on $2I$.
 
   \paragraph{The full picture.}
-    The admissibility ratio evolves along the $\mathrm{SU}(2)$ chain as
-    \begin{equation}
-      \underbrace{\sqrt{\tfrac{4}{3}}}_{\displaystyle Q_8}
-      \;\longrightarrow\;
-      \underbrace{\sqrt{\tfrac{14}{9}}}_{\displaystyle 2I}
-      \;\longrightarrow\;
-      \underbrace{R_p \in (1,\,(\sqrt{p}+1)/(\sqrt{p}-1))}_{\displaystyle
-      \mathrm{LPS}}
-      \;\longrightarrow\;
-      1,
-      \label{eq:ratio-sequence-concl}
-    \end{equation}
-    and along the $\mathrm{SU}(3)$ chain as
-    \begin{equation}
-      \underbrace{\sqrt{\tfrac{3}{2}}\;(\text{degen.})}_{\displaystyle \Delta(27)}
-      \;\longrightarrow\;
-      \underbrace{\sqrt{\tfrac{12}{7}}}_{\displaystyle \Sigma(168)}
-      \;\longrightarrow\;
-      [\text{open}],
-      \label{eq:ratio-sequence-su3-concl}
-    \end{equation}
-    where the final entry corresponds to an LPS-type family for $\mathrm{SU}(3)$
-    (open; analogous to Sections~\ref{sec:step6a-lps}--\ref{sec:step6d}).
-    Both sequences satisfy $R > 1$ at every finite level and are expected to tend to $1$
-    in the respective continuum limits $\mathrm{SU}(2)$ and $\mathrm{SU}(3)$.
+    The admissibility ratios measured are $\sqrt{4/3}$ on $Q_8$ and $\sqrt{14/9}$ on $2I$,
+    the values $R_p$ of Table~\ref{tab:lps-chain} for the LPS quaternions, and
+    $\sqrt{3/2}$ (degenerate) on $\Delta(27)$ and $\sqrt{12/7}$ on $\Sigma(168)$.
+    They exceed $1$ in every case.
+    They do not form sequences: the LPS family is not a subgroup of $\mathrm{SU}(2)$,
+    $\Delta(27)$ and $\Sigma(168)$ are not nested, and no continuum limit of $R$ is derived.
+    An LPS-type family for $\mathrm{SU}(3)$ is open (compare
+    Sections~\ref{sec:step6a-lps}--\ref{sec:step6d}).
 
   \paragraph{Interpretation.}
-    The sequence~\eqref{eq:ratio-sequence-concl} has a precise physical
-    reading: the bounded-flux filter is strongest for the smallest,
-    most discrete substrates, and weakens as the substrate grows toward the
-    $\mathrm{SU}(2)$ continuum.
-    In the limit, the full rotational symmetry of $S^3$ is restored and
-    every spin sector becomes equally admissible.
-    The discrete hierarchy is not a defect of the finite approximations
-    but a genuine structural feature of bounded relational capacity at
-    finite resolution.
+    On every finite group studied, the bounded-flux filter favours the
+    lowest-dimensional non-abelian sectors.
+    Its behaviour toward a continuum, and whether it disappears there, are not
+    established by these results.
 
-    The algebraic origin of the hierarchy is uniform across both chains.
+    The algebraic origin of the hierarchy is uniform across the groups studied.
     At every level, the generating set $S$ has higher character coherence
     with the lowest-dimensional faithful representations than with the higher ones.
     This coherence, measured by $\kappa_j = \mu_j/d$ (with $d = |S|$), is the
     fundamental observable driving the admissibility selection.
 
   \paragraph{Summary.}
-    The analysis demonstrates that, on every Cayley graph in the chains
-    $Q_8 \subset 2I \subset \mathrm{PSL}(2,\mathbb{F}_q)$ and
-    $\Delta(27) \subset \Sigma(168) \subset \mathrm{SU}(3)$,
+    The analysis demonstrates that, on the Cayley graphs of $Q_8$, $2I$, $\Delta(27)$ and
+    $\Sigma(168)$ studied here, and for the $\mathrm{SU}(2)$ averages of the LPS quaternions,
     the local bounded-flux constraint selects the lowest-dimensional non-abelian sector
-    as the most admissible.
+    as the most admissible (tied with abelian sectors on $\Delta(27)$).
     This selection is purely spectral: it requires no additional dynamical
     principle beyond the constraint itself and the algebraic structure of the
     generating set.
     The mechanism survives the non-linear DBI correction on $Q_8$, persists
-    through the explicit spin tower of $2I$, extends to the full LPS family
-    approaching $\mathrm{SU}(2)$, and now admits an exact parallel for the
-    $\mathrm{SU}(3)$ chain through $\Sigma(168)$.
+    through the explicit spin tower of $2I$, holds for the $\mathrm{SU}(2)$ averages of the
+    LPS quaternions at every prime tested, and now admits an exact parallel on the
+    $\mathrm{SU}(3)$ subgroup $\Sigma(168)$.
     It constitutes a minimal but complete demonstration that bounded
     relational capacity can favour low-dimensional non-abelian sectors through
-    spectral admissibility alone, uniformly on finite subgroups of $\mathrm{SU}(2)$ and
-    $\mathrm{SU}(3)$.
+    spectral admissibility alone, uniformly on the finite subgroups of $\mathrm{SU}(2)$ and
+    $\mathrm{SU}(3)$ studied.
     It does not derive the Standard Model gauge group: in the programme the colour factor
     and the complete group are open, the O31 derivations being withdrawn~\cite{Beau2026a35}.
 
