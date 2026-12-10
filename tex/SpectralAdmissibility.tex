@@ -1423,7 +1423,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   ($q$ prime);
   for the field $q = 17$ of the pair $(p,q) = (13,17)$ tabulated below, even $A_5$ is absent.
   An exhaustive search over the primes $q \leq 31$ (\texttt{code/lps\_chain\_check.py})
-  confirms these statements.
+  confirms the statements on $\mathrm{SL}(2,\mathbb{F}_q)$ and $\mathrm{PSL}(2,\mathbb{F}_q)$;
+  the statement on $\mathrm{PGL}(2,\mathbb{F}_q)$ follows from its dihedral Sylow $2$-subgroups.
   Nor do the LPS graphs approximate $S^3$: as $q \to \infty$ at fixed $p$ they converge
   locally to the $(p+1)$-regular tree (Section~\ref{sec:step6b}).
   The first step is an explicit symmetric generating set whose structural role is
@@ -1557,7 +1558,7 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \label{sec:step6a-analogy}
 
     The structural role of $S_p$ parallels that of the generating sets
-    used on $Q_8$ and $2I$; $S_p$ is not a union of conjugacy classes
+    used on $Q_8$ and $2I$; as a subset of $\mathrm{SU}(2)$, $S_p$ is not a union of conjugacy classes
     (Section~\ref{sec:step6b}).
     Table~\ref{tab:gensets} summarises the three parallel constructions.
 
@@ -1953,7 +1954,8 @@ set $S_p \subset \mathrm{PSL}(2,\mathbb{F}_q)$ of cardinality $p+1$,
 defined by the four-square decomposition of $p$ and the spinor embedding
 $\Phi_q$.
 Its structural role parallels that of $\{\pm i,\pm j,\pm k\}$ for
-$Q_8$ and the order-10 classes for $2I$, without being a union of conjugacy classes.
+$Q_8$ and the order-10 classes for $2I$, without being a union of conjugacy classes of
+$\mathrm{SU}(2)$.
 
 \medskip
 \noindent\textbf{6b.}
@@ -1987,7 +1989,8 @@ continuum limit is derived.
 \medskip
 \noindent\textbf{Physical interpretation.}
 On each case studied, the bounded-flux constraint acts as a spectral filter
-that favours the spin-$\tfrac{1}{2}$ sector (tied with spin~$\tfrac{3}{2}$ on $2I$).
+that favours the spin-$\tfrac{1}{2}$ sector (tied with spin~$\tfrac{3}{2}$ on $2I$; for the LPS
+quaternions, on the averages $\lambda_j$).
 Whether and how this filter weakens toward a continuum is not established
 by these results.
   % <<< End input: 10-step6bcd/step6bcd.tex
@@ -2141,9 +2144,9 @@ $\Delta(27)$ and $\Sigma(168)$}
     characters share $\lambda = 6$ with the Weil representation.
     The $\Delta(27)$ result is therefore a \emph{proto-hierarchy}: it establishes the
     $\mu_{\mathbf{3}} = 0$ structural anchor, but the strict dominance of the
-    three-dimensional sector over all competitors only emerges at the $\Sigma(168)$ level,
-    as $Q_8$ provides the tracelessness anchor while $2I$ yields a spin tower in which
-    spin~$\tfrac{1}{2}$ is not exceeded (with a tie at spin~$\tfrac{3}{2}$).
+    three-dimensional sector over all competitors is obtained on $\Sigma(168)$.
+    The $\mathrm{SU}(2)$ side differs: $Q_8$ already gives strict dominance of the
+    two-dimensional sector, and on $2I$ spin~$\tfrac{1}{2}$ is tied with spin~$\tfrac{3}{2}$.
 
   \subsection{$\Sigma(168) = \mathrm{PSL}(2,7)$: conjugacy classes and character table}
     \label{sec:sigma168-chars}

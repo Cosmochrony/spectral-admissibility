@@ -170,4 +170,4 @@ if __name__ == "__main__":
     print("\n6. Largest eigenvalue of T_j versus mu_1/2 (averages-only caveat)")
     for p, n in [(37, 30), (41, 17)]:
         T = sum(spin_matrix(su2(*w, p), n) for w in omega(p))
-        print(f"   p = {p}, j = {n}/2: max eig T_j = {max(np.linalg.eigvals(T).real):.3f}, mu_1/2 = {mu(p, 1):.3f}")
+        print(f"   p = {p}, j = {n/2:g}: max eig T_j = {max(np.linalg.eigvals(T).real):.3f}, mu_1/2 = {mu(p, 1):.3f}")
