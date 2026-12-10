@@ -1,6 +1,6 @@
-"""Verification script for the SU(2) chain and the LPS section of SpectralAdmissibility (version 2.1).
+"""Verification script for the SU(2) chain and the LPS section of SpectralAdmissibility.
 
-Reproduces every number used in Sections 9-10 and in the corrected chain statements:
+Reproduces every number used in Sections 9-10 and in the chain statements:
 
 1. Subgroups (exhaustive search, every prime q <= 31):
    - Q8 embeds in SL(2,F_q) for every odd q, and in PSL(2,F_q) for no q;
@@ -17,6 +17,8 @@ Reproduces every number used in Sections 9-10 and in the corrected chain stateme
 
 5. kappa_j = mu_j/|S| on 2I with S = 10a u 10b (classes of real part cos(pi/5) and cos(3pi/5), 12 each), and
    the facts used for Omega_5: det = 5 = 0 in F_5 and |Omega_5| = 6.
+6. Individual eigenvalues of T_j exceeding mu_1/2 (the ordering of Prop. lps-hierarchy holds for averages only):
+   p = 37, j = 15 and p = 41, j = 17/2.
 
 Deterministic; no randomness. Run: python code/lps_chain_check.py
 """
@@ -129,7 +131,7 @@ if __name__ == "__main__":
         print("  ", q, q % 10, *subgroup_flags(q))
     print("   Lagrange: 168 mod 27 =", 168 % 27)
 
-    print("\n2. Scalarity of T_j on V_j (max |eig - mean| per 2j = 1..2*floor(p/2))")
+    print("\n2. Scalarity of T_j on V_j (spread max(eig) - min(eig) per 2j = 1..2*floor(p/2))")
     for p in [5, 13, 17, 29]:
         gs = [su2(*w, p) for w in omega(p)]
         spreads, agree = [], True
@@ -165,3 +167,7 @@ if __name__ == "__main__":
         m = sum(12 * sin((n + 1) * psi) / sin(psi) for psi in (3.141592653589793 / 5, 3 * 3.141592653589793 / 5)) / (n + 1)
         print(f"   j = {n/2}: mu = {m:.4f}, lambda = {24 - m:.4f}, kappa = {m/24:.4f}")
     print(f"   |Omega_5| = {len(omega(5))}, norms mod 5 = {sorted({(a*a+b*b+c*c+d*d) % 5 for (a,b,c,d) in omega(5)})}")
+    print("\n6. Largest eigenvalue of T_j versus mu_1/2 (averages-only caveat)")
+    for p, n in [(37, 30), (41, 17)]:
+        T = sum(spin_matrix(su2(*w, p), n) for w in omega(p))
+        print(f"   p = {p}, j = {n}/2: max eig T_j = {max(np.linalg.eigvals(T).real):.3f}, mu_1/2 = {mu(p, 1):.3f}")

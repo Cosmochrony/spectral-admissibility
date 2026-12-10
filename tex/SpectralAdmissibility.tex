@@ -107,9 +107,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     $|\partial_t \chi| \leq c_{\mathrm{BI}}$ eliminates modes whose local evolution would
     exceed the substrate's relational capacity.
   \end{enumerate}
-  The goal of this note is to make step~2 explicit and calculable on the simplest
+  The goal of this note is to make step~2 explicit and calculable on small
   non-trivial finite graphs encoding quaternionic and $\mathrm{SU}(3)$-type algebraic structures,
-  as minimal discrete proxies for $\mathrm{SU}(2)$- and $\mathrm{SU}(3)$-type sectors.
+  as discrete proxies for $\mathrm{SU}(2)$- and $\mathrm{SU}(3)$-type sectors.
   % <<< End input: 01-intro/intro.tex
   % >>> Begin input: 02-q8-cayley/q8-cayley.tex
 \section{The $Q_8$ Cayley Graph}
@@ -1414,7 +1414,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   Lubotzky--Phillips--Sarnak (LPS) Ramanujan graphs~\cite{LPS1988}, which are Cayley graphs
   of $\mathrm{PSL}(2,\mathbb{F}_q)$ or $\mathrm{PGL}(2,\mathbb{F}_q)$.
   These groups do not continue the inclusion chain.
-  For every $q$, $Q_8$ does not embed in $\mathrm{PSL}(2,\mathbb{F}_q)$, whose Sylow
+  For every $q$, $Q_8$ embeds neither in $\mathrm{PGL}(2,\mathbb{F}_q)$, whose Sylow $2$-subgroups
+  are dihedral for odd $q$, nor in $\mathrm{PSL}(2,\mathbb{F}_q)$, whose Sylow
   $2$-subgroups are dihedral (possibly Klein four-groups) for odd $q$ and elementary abelian
   for even $q$; hence $2I \supset Q_8$ does not embed either.
   The group $2I \cong \mathrm{SL}(2,\mathbb{F}_5)$ embeds in $\mathrm{SL}(2,\mathbb{F}_q)$, and
@@ -1555,8 +1556,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
   \subsection{Structural analogy with $Q_8$ and $2I$}
     \label{sec:step6a-analogy}
 
-    The structural role of $S_p$ is the exact analogue of the generating sets
-    used on $Q_8$ and $2I$.
+    The structural role of $S_p$ parallels that of the generating sets
+    used on $Q_8$ and $2I$; $S_p$ is not a union of conjugacy classes
+    (Section~\ref{sec:step6b}).
     Table~\ref{tab:gensets} summarises the three parallel constructions.
 
     \begin{table}[h]
@@ -1810,9 +1812,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
         \hline
         $\tfrac{1}{2}$ & $2.683$  & $3.317$                 & $0.549$                                    \\
         $1$            & $-0.400$ & $6.400$                 & $0.395$                                    \\
-        $\tfrac{3}{2}$ & $-1.610$ & $7.610$                 & $0.362$                                    \\
+        $\tfrac{3}{2}$ & $-1.610$ & $7.610$                 & $0.363$                                    \\
         $2$            & $-0.912$ & $6.912$                 & $0.380$                                    \\
-        $\tfrac{5}{2}$ & $0.394$  & $5.607$                 & $0.422$                                    \\
+        $\tfrac{5}{2}$ & $0.394$  & $5.606$                 & $0.422$                                    \\
         $3$            & $0.953$  & $5.047$                 & $0.445$                                    \\
         \hline
       \end{tabular}
@@ -1866,8 +1868,14 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     \end{equation}
     for every prime $p \equiv 1 \pmod{4}$ tested up to $p = 109$.
     The spin-$\tfrac{1}{2}$ sector therefore carries the largest admissibility
-    window $A^{\max}_{1/2} > A^{\max}_j$ for all $j > \tfrac{1}{2}$.
+    window $A^{\max}_{1/2} > A^{\max}_j$ for all $j > \tfrac{1}{2}$, with $A^{\max}_j$
+    defined from the average $\lambda_j$.
   \end{proposition}
+
+  \noindent
+  The ordering concerns averages only: for $j \geq 2$, where $T_j$ is not scalar, individual
+  eigenvalues of $T_j$ can exceed $\mu_{1/2}$ (for example at $p = 37$, $j = 15$, and at
+  $p = 41$, $j = \tfrac{17}{2}$; \texttt{code/lps\_chain\_check.py}).
 
   \noindent
   The check covers every $j$: since $|\chi_j(\phi)| \leq 1/\sin\phi$, one has
@@ -1911,7 +1919,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       LPS $p = 89$ & 90    & 47.388          & 94.993           & $1.416$                     \\
       \hline
     \end{tabular}
-    \caption{Admissibility ratio $R$ on $Q_8$ and $2I$ (graph eigenvalues) and for the
+    \caption{Admissibility ratio $R$ on $Q_8$ and $2I$ (graph eigenvalues of the spin-type
+      sectors; on $2I$ the four-dimensional representation of $A_5$ gives $\lambda = 30$) and for the
       LPS quaternions ($\mathrm{SU}(2)$ averages of Section~\ref{sec:step6b},
       $\lambda_{\max}$ the largest $\lambda_j$ for $\tfrac{1}{2} < j \leq \lfloor p/2 \rfloor$).
       The ratio $R > 1$ in every case listed.
@@ -1943,8 +1952,8 @@ The four sub-steps establish the following.
 set $S_p \subset \mathrm{PSL}(2,\mathbb{F}_q)$ of cardinality $p+1$,
 defined by the four-square decomposition of $p$ and the spinor embedding
 $\Phi_q$.
-Its structural role is exactly analogous to $\{\pm i,\pm j,\pm k\}$ for
-$Q_8$ and the order-10 classes for $2I$.
+Its structural role parallels that of $\{\pm i,\pm j,\pm k\}$ for
+$Q_8$ and the order-10 classes for $2I$, without being a union of conjugacy classes.
 
 \medskip
 \noindent\textbf{6b.}
@@ -1964,7 +1973,7 @@ golden-ratio identity on $2I$.
 
 \medskip
 \noindent\textbf{6d.}
-The admissibility ratio $R_p > 1$ at every prime tested ($5 \leq p \leq 89$).
+The admissibility ratio $R_p > 1$ at every prime tested ($5 \leq p \leq 109$).
 It is not bounded by the Ramanujan window $({\sqrt{p}+1})/({\sqrt{p}-1})$,
 and no limit as $p \to \infty$ is claimed.
 
@@ -2014,9 +2023,8 @@ $\Delta(27)$ and $\Sigma(168)$}
     a faithful $3$-dimensional representation).
     These are statements about finite subgroups of $\mathrm{SU}(3)$; no identification of
     $\mathrm{SU}(3)$ with a colour group of the programme is used or implied.
-    The O31 derivation of $\mathrm{SU}(3)$ from colour-triplet co-admissibility, which an earlier
-    version cited here for context, is withdrawn together with every gauge-group derivation of
-    that record~\cite{Beau2026a35}.
+    No derivation of $\mathrm{SU}(3)$ from colour-triplet co-admissibility is available:
+    the gauge-group derivations of~\cite{Beau2026a35} are withdrawn.
     The analogy with the $\mathrm{SU}(2)$ chain is summarised in
     Table~\ref{tab:su2-su3-analogy}.
 
@@ -2134,8 +2142,8 @@ $\Delta(27)$ and $\Sigma(168)$}
     The $\Delta(27)$ result is therefore a \emph{proto-hierarchy}: it establishes the
     $\mu_{\mathbf{3}} = 0$ structural anchor, but the strict dominance of the
     three-dimensional sector over all competitors only emerges at the $\Sigma(168)$ level,
-    exactly as $Q_8$ provides the tracelessness anchor while $2I$ yields the strict spin
-    tower.
+    as $Q_8$ provides the tracelessness anchor while $2I$ yields a spin tower in which
+    spin~$\tfrac{1}{2}$ is not exceeded (with a tie at spin~$\tfrac{3}{2}$).
 
   \subsection{$\Sigma(168) = \mathrm{PSL}(2,7)$: conjugacy classes and character table}
     \label{sec:sigma168-chars}
@@ -2483,8 +2491,8 @@ $\Delta(27)$ and $\Sigma(168)$}
     established by these results.
 
     The algebraic origin of the hierarchy is uniform across the groups studied.
-    On each group studied, no sector has higher character coherence with the generating
-    set $S$ than the lowest-dimensional faithful representations, with ties (spin
+    On each group studied, no non-trivial sector has higher character coherence with the
+    generating set $S$ than the lowest-dimensional faithful representations, with ties (spin
     $\tfrac{3}{2}$ on $2I$, six abelian sectors on $\Delta(27)$).
     This coherence, measured by $\kappa_j = \mu_j/d$ (with $d = |S|$), is the
     fundamental observable driving the admissibility selection.
