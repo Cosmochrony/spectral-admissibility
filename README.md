@@ -1,4 +1,4 @@
-This repository contains the source of the **Spectral Admissibility 2.2** Cosmochrony paper  
+This repository contains the source of the **Spectral Admissibility 2.2** Cosmochrony paper
 *Spectral Admissibility under Bounded Flux: Non-Abelian Mode Selection on Cayley Graphs of SU(2) and SU(3) Subgroups*.
 
 This work develops the first analytically tractable instance of the **spectral admissibility
