@@ -7,7 +7,7 @@ authors:
     given-names: "Jérôme"
 repository-code: "https://github.com/Cosmochrony/spectral-admissibility"
 url: "https://cosmochrony.org/science/spectral/program/admissibility/"
-version: "2.1"
+version: "2.2"
 doi: "10.5281/zenodo.18944985"
 license: "CC-BY-4.0"
 preferred-citation:

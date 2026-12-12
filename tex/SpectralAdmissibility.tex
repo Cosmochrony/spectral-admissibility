@@ -2,7 +2,7 @@
 
 \usepackage{amsmath, amsthm, amssymb, amstext}
 \usepackage{hyperref}
-\hypersetup{pdftitle={Spectral Admissibility under Bounded Flux: Non-Abelian Mode Selection on Cayley Graphs of SU(2) and SU(3) Subgroups},pdfauthor={J\'er\^ome Beau},pdfsubject={SpectralAdmissibility, version 2.1}}
+\hypersetup{pdftitle={Spectral Admissibility under Bounded Flux: Non-Abelian Mode Selection on Cayley Graphs of SU(2) and SU(3) Subgroups},pdfauthor={J\'er\^ome Beau},pdfsubject={SpectralAdmissibility, version 2.2}}
 \usepackage{geometry}
 \usepackage{graphicx}
 \usepackage{doi}
@@ -18,78 +18,50 @@
 Non-Abelian Mode Selection on Cayley Graphs of $\mathrm{SU}(2)$
 and $\mathrm{SU}(3)$ Subgroups}
 \author{Jérôme Beau}
+\date{2026\\[2pt]\small Version 2.2}
 \begin{document}
   \maketitle
 
   \begin{abstract}
     % >>> Begin input: abstract.tex
-We present the first analytically tractable instance of the spectral admissibility
-programme proposed in the Cosmochrony framework.
-On the undirected Cayley graph of the quaternion group $Q_8$, with generators
-$S=\{\pm i,\pm j,\pm k\}$, a local bounded–flux constraint
-$|\partial_t\chi_v|\le c_{\mathrm{BI}}$ induces a hierarchy of maximal admissible
-mode amplitudes across irreducible spectral sectors.
+We study how a local bounded-flux constraint filters spectral modes on finite Cayley graphs.
+On the quaternion group $Q_8$, with generators $S=\{\pm i,\pm j,\pm k\}$, the constraint
+$|\partial_t\chi_v|\le c_{\mathrm{BI}}$ gives the linearised amplitude envelope
+$A_n^{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$.
+The quaternionic sector has Laplacian eigenvalue $6$, against $8$ for the nontrivial abelian
+sectors, and amplitude contrast $\sqrt{4/3}$.
+Weakly nonlinear corrections preserve this hierarchy; the exact one-mode Dirac--Born--Infeld
+solution has the same saturation boundary.
 
-In the linearised regime, the admissibility bound takes the universal form
-\[
-  A_n^{\max}=\frac{c_{\mathrm{BI}}}{\sqrt{\lambda_n}},
-\]
-where $\lambda_n$ are the Laplacian eigenvalues of the graph.
-This produces a spectral hierarchy in which the non-abelian sector
-admits a larger maximal effective amplitude than the nontrivial abelian sectors
-by a factor $\sqrt{4/3}$.
+On the binary icosahedral group $2I$, with its two order-ten generating classes, the specified
+low-spin restrictions have four nontrivial levels $18,20,24,28$ and contrast $\sqrt{14/9}$;
+spin $\tfrac12$ ties with spin $\tfrac32$.
+This is a scoped hierarchy along $Q_8\subset2I\subset\mathrm{SU}(2)$, not the full $2I$ spectrum.
+The LPS finite-field graph family is separate: its fixed-degree local limit is a regular tree,
+whereas the paper's LPS spin values are trace averages of normalized quaternions in $\mathrm{SU}(2)$.
+No Ramanujan bound on those ratios or continuum limit is claimed.
 
-We then perform a weakly nonlinear modal reduction of the discrete
-Dirac–Born–Infeld dynamics and show that the first nonlinear corrections
-preserve this hierarchy.
-Solving the one-mode DBI dynamics exactly on the $Q_8$ graph, we further show
-that the same envelope $A_n^{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ coincides with the
-exact saturation boundary, demonstrating structural stability beyond the
-perturbative regime.
+For the declared six-generator graph on $\Delta(27)=\mathrm{Heis}_3(\mathbb F_3)$, the faithful
+three-dimensional adjacency blocks are non-scalar, with polynomial $t^3-9t-9$.
+Their conjugate spectra agree; the three Laplacian eigenvalues are approximately
+$2.589$, $7.185$ and $8.227$, without a scalar level $6$.
+On the separate subgroup $\Sigma(168)=\mathrm{PSL}(2,7)$, the order-four conjugacy class gives
+scalar nontrivial levels $28,42,48$.
+The conjugate triplets tie at $28$ and strictly dominate the other nontrivial sectors, with
+contrast $\sqrt{12/7}$, fixed by the class character identity $\chi_{\mathbf3}=1$.
 
-The analysis is extended to the binary icosahedral group $2I$, the largest of the
-exceptional finite subgroups of $\mathrm{SU}(2)$ (binary tetrahedral, octahedral and
-icosahedral), where the same admissibility envelope generates
-a four-level hierarchy across spin sectors with contrast $\sqrt{14/9}$.
-Together these results provide explicit realizations of spectral admissibility
-along the chain
-\[
-  Q_8 \subset 2I \subset \mathrm{SU}(2).
-\]
+\emph{Interpretive outlook.}
+These finite examples read bounded flux as a spectral filter favouring non-abelian modes;
+block averages must be distinguished from eigenmodes when adjacency is not scalar.
+They do not derive a Standard Model gauge group or a continuum geometry.
 
-The analysis is further extended to two finite subgroups of $\mathrm{SU}(3)$, following the
-parallel structure.
-On the Heisenberg group $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$, the
-tracelessness mechanism produces $\mu_{\mathbf{3}} = 0$ for the Weil representation, establishing
-the structural anchor of the $\mathrm{SU}(3)$ hierarchy.
-On the group $\Sigma(168) = \mathrm{PSL}(2,7)$ of order~$168$, the analogue of $2I$ for
-$\mathrm{SU}(3)$, a complete character-theoretic computation for the canonical generating set
-$S = C_4$ (the $42$ elements of order~$4$) yields
-\[
-  \lambda_{\mathbf{3}} = \lambda_{\bar{\mathbf{3}}} = 28
-  \;<\;
-  \lambda_{\mathbf{6}} = \lambda_{\mathbf{8}} = 42
-  \;<\;
-  \lambda_{\mathbf{7}} = 48,
-\]
-with admissibility contrast $\sqrt{12/7} \approx 1.309$.
-This establishes that the fundamental and anti-fundamental representations of $\mathrm{SU}(3)$
-are co-admissible and strictly dominate all other non-trivial sectors, in exact analogy with the
-$\mathrm{SU}(2)$ result on $2I$.
-The algebraic origin is the character identity $\chi_{\mathbf{3}}(g) = 1$ for all $g \in C_4$,
-the $\mathrm{SU}(3)$ counterpart of the golden-ratio identity on $2I$.
-
-More generally, the results show that bounded substrate capacity can act as a
-purely spectral filter favouring low-lying non-abelian sectors of relational
-dynamics, and that this mechanism operates uniformly across the finite subgroups of
-$\mathrm{SU}(2)$ and $\mathrm{SU}(3)$ studied.
-
-\medskip
-\noindent\textbf{Keywords:} Spectral graph theory, Cayley graphs, Representation theory,
-Laplacian spectrum, Dirac--Born--Infeld dynamics, Non-abelian symmetry, Bounded-flux dynamics,
-$\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     % <<< End input: abstract.tex
   \end{abstract}
+
+  \paragraph{Keywords.}
+  Spectral graph theory; Cayley graphs; Representation theory;
+  Laplacian spectrum; Dirac--Born--Infeld dynamics; Non-abelian symmetry; Bounded-flux dynamics;
+  $\mathrm{SU}(3)$; $\mathrm{PSL}(2,7)$; $\Sigma(168)$; finite subgroups
 
   \clearpage
   \tableofcontents
@@ -1178,19 +1150,22 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     making it the natural next test case for the spectral admissibility
     programme.
 
-    The irreducible representations of $2I$ are labelled by spin and have
-    dimensions matching the low-spin content of $\mathrm{SU}(2)$:
+    The irreducible representations of $2I$ have dimensions
     \begin{equation}
       \underbrace{1}_{\text{spin }0},\quad
-      \underbrace{2,\,2'}_{\text{spin }\tfrac{1}{2}},\quad
-      \underbrace{3,\,3'}_{\text{spin }1},\quad
-      \underbrace{4,\,4'}_{\text{spin }\tfrac{3}{2}},\quad
+      2,\,2',\quad
+      3,\,3',\quad
+      4,\,4',\quad
       \underbrace{5}_{\text{spin }2},\quad
       \underbrace{6}_{\text{spin }\tfrac{5}{2}}.
       \label{eq:2I-irreps}
     \end{equation}
-    Of these nine irreps, six are spin-type in the sense that they arise from
-    restrictions of $\mathrm{SU}(2)$ representations.
+    The six restrictions of spins $0,\tfrac12,1,\tfrac32,2,\tfrac52$ are irreducible;
+    these are the spin-type sectors used below.
+    The other doublet and triplet are their distinct Galois conjugates.
+    Of the two four-dimensional irreps, only the spin-$\tfrac32$ restriction has central
+    character $-4$ at $-I$; the other descends to $A_5$ and has central character $+4$.
+    Dimensions alone do not assign a spin to an irrep.
 
   \subsection{Conjugacy classes and character table}
     \label{sec:step5-chars}
@@ -1228,7 +1203,7 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
         \hline
         \chi_1 & 1 &  1 &  1 &  1 &  1 &  1 &  1 &  1 &  1 \\
         \chi_2 & 2 & -2 & -1 &  0 & \bar\varphi & -\varphi & 1 & \varphi & -\bar\varphi \\
-        \chi_3 & 3 &  3 &  0 & -1 & \varphi & -\bar\varphi & 0 & -\bar\varphi & \varphi \\
+        \chi_3 & 3 &  3 &  0 & -1 & -\bar\varphi & \varphi & 0 & \varphi & -\bar\varphi \\
         \chi_4 & 4 & -4 &  1 &  0 & -1 & -1 & -1 & 1 & 1 \\
         \chi_5 & 5 &  5 & -1 &  1 &  0 &  0 & -1 & 0 & 0 \\
         \chi_6 & 6 & -6 &  0 &  0 &  1 &  1 &  0 & -1 & -1
@@ -1467,14 +1442,16 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     The role of the two primes is asymmetric: $p$ determines the degree
     $d = p+1$ (and hence the generating set structure), while $q$ determines
     the size of the group.
-    Step~6 fixes $p$ and varies $q \to \infty$.
+    Step~6a fixes $p$ and varies $q \to \infty$ in the finite-field graph family.
+    Steps~6b--6d study the normalised quaternions in $\mathrm{SU}(2)$ as $p$ varies, without $q$.
 
 % ------------------------------------------------------------
   \subsection{Quaternion algebra and the spinor embedding}
     \label{sec:step6a-quat}
 
-    The Hurwitz quaternion algebra $\mathbb{H}(\mathbb{Z})$ embeds into
-    $M_2(\mathbb{F}_q)$ via the standard spinor map.
+    The integer-coordinate quaternion order $\mathbb{H}(\mathbb{Z})$ maps to
+    $M_2(\mathbb{F}_q)$ by reduction modulo $q$ and the standard matrix realization.
+    This is not an embedding: its kernel contains $q\mathbb{H}(\mathbb{Z})$.
     Fix a square root of $-1$ in $\mathbb{F}_q$, denoted $\mathbf{i}_q$
     (which exists since $q \equiv 1 \pmod{4}$).
     The map
@@ -1521,8 +1498,10 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
         \qquad a > 0,\; a \text{ odd},\; b, c, d \text{ even}.
         \label{eq:sum-of-4-squares}
       \end{equation}
-      By Jacobi's four-square theorem, after quotienting by sign and permutation
-      symmetries, there are exactly $p+1$ such solutions.
+      Jacobi's four-square theorem gives $8(p+1)$ ordered signed solutions.
+      There is exactly one odd coordinate; fixing its position to be $a$ and its sign positive
+      selects $p+1$ solutions~\cite{LPS1988}.
+      The remaining coordinate signs and permutations are retained as distinct generators.
       For each $(a,b,c,d) \in \Omega_p$, define
       \begin{equation}
         g_{(a,b,c,d)}
@@ -1586,16 +1565,17 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \end{tabular}
     \end{table}
 
-    In each case the generating set arises from lifting rotational generators
-    of the quotient ($SO(3)$, $A_5$, or $\mathrm{PGL}(2,\mathbb{F}_q)$) to
-    the spinorial cover via the quaternion map.
+    For $Q_8$ and $2I$ the construction uses spinorial lifts of rotations.
+    For the LPS family it uses quaternion reduction and projectivization over a finite field;
+    it is not a spinorial lift of $\mathrm{PGL}(2,\mathbb{F}_q)$.
     The precise target group is $\mathrm{PSL}(2,\mathbb{F}_q)$ or
     $\mathrm{PGL}(2,\mathbb{F}_q)$ depending on the arithmetic conditions on
     the pair $(p,q)$~\cite{LPS1988}; both cases yield Ramanujan graphs with
     the same spectral bound~\eqref{eq:ramanujan-bound}.
     The degree $d = p+1$ is fixed by $p$ independently of $q$; the group size
     is controlled by $q$.
-    Step~6 exploits this decoupling: fix $p$ and vary $q \to \infty$.
+    Step~6a exploits this decoupling at fixed $p$; the $\mathrm{SU}(2)$ averages of
+    Steps~6b--6d instead depend on $p$ alone.
 
 % ------------------------------------------------------------
   \subsection{The Ramanujan property}
@@ -1745,6 +1725,8 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
     As $q \to \infty$ with $p$ fixed, the Cayley graph $X^{p,q}$ converges
     locally to the $(p+1)$-regular tree, and its spectral measure converges
     to the Kesten--McKay measure supported on $[(\sqrt{p}-1)^2,(\sqrt{p}+1)^2]$.
+    The local limit follows from the diverging girth~\cite[Theorem~3.4]{LPS1988};
+    the spectral limit follows from the short-cycle criterion~\cite[Theorem~1.1]{McKay1981}.
     This limit carries no $\mathrm{SU}(2)$ structure.
     The computation below is therefore not a limit of the spectrum of $X^{p,q}$.
     It treats the normalised LPS quaternions as elements of $\mathrm{SU}(2)$ and
@@ -1784,7 +1766,9 @@ $\mathrm{SU}(3)$, $\mathrm{PSL}(2,7)$, $\Sigma(168)$, finite subgroups
       \label{eq:mu-lps-su2}
       \end{equation}
       Schur's lemma makes $T_j$ scalar when the generating set is a union of
-      conjugacy classes, which a finite subset of $\mathrm{SU}(2)$ is not.
+      conjugacy classes.
+      A finite union of classes in $\mathrm{SU}(2)$ is contained in its centre; the present
+      LPS set contains noncentral elements and is not such a union.
       Here $\Omega_p$ is invariant under every signed permutation of $(b,c,d)$, so $T_j$
       commutes with the action of the binary octahedral group $2O$ on $V_j$; since $V_j$ is
       irreducible under $2O$ exactly for $j \leq \tfrac{3}{2}$, $T_j$ is scalar for
@@ -2042,8 +2026,8 @@ $\Delta(27)$ and $\Sigma(168)$}
         Second case & $2I$ (order 120) & $\Sigma(168)$ (order 168) \\
         Target Lie group & $\mathrm{SU}(2)$ & $\mathrm{SU}(3)$ \\
         Faithful rep dimension & $2$ & $3$ \\
-        Structural anchor & $\mu_{\rho_4} = 0$ (Pauli tracelessness) & $\mu_{\mathbf{3}} = 0$
-        (Weil tracelessness) \\
+        Block trace & $\mu_{\rho_4} = 0$ (scalar block) & $\operatorname{tr} T_{\mathbf{3}} = 0$
+        (non-scalar block) \\
         Algebraic identity & $\varphi - 1/\varphi = 1$ (golden ratio) & $\chi_{\mathbf{3}}(g)
         = 1$ for $g \in C_4$ \\
         \hline
@@ -2081,72 +2065,66 @@ $\Delta(27)$ and $\Sigma(168)$}
     The two three-dimensional representations are the Weil representation $\mathbf{3}$ and
     its complex conjugate $\bar{\mathbf{3}}$.
 
-    \subsubsection{Generating set and the $\mu_{\mathbf{3}} = 0$ identity}
+    \subsubsection{Generating set and non-scalar three-dimensional blocks}
 
-    The standard generating set is
+    The declared generating set is
     \begin{equation}
-      S_{27} = \{X^{\pm 1},\, Y^{\pm 1},\, (XY)^{\pm 1}\},
-      \qquad
-      |S_{27}| = 6,
+      S_{27}=\{X^{\pm1},Y^{\pm1},(XY)^{\pm1}\},\qquad |S_{27}|=6,
       \label{eq:S27}
     \end{equation}
-    where $X, Y$ are the canonical generators of $\Delta(27)$ satisfying
-    $[X,Y] = Z$ (the central generator).
-
-    In the Weil representation $\mathbf{3}$, the character values on generators are
+    with $[X,Y]=Z$ the central generator.
+    This set is closed under inversion but not under conjugation: conjugating $X$ by $Y$
+    produces a nontrivial central multiple of $X$ outside $S_{27}$.
+    Thus its adjacency blocks $T_\rho=\sum_{s\in S_{27}}\rho(s)$ need not be scalar.
+    In either faithful three-dimensional Heisenberg representation,
     \begin{equation}
-      \chi_{\mathbf{3}}(X^{\pm 1}) = 1,
-      \qquad
-      \chi_{\mathbf{3}}(Y^{\pm 1}) = \omega^{\pm 1},
-      \qquad
-      \chi_{\mathbf{3}}((XY)^{\pm 1}) = \omega^{\pm 1},
+      \chi_{\mathbf{3}}(X^{\pm1})=
+      \chi_{\mathbf{3}}(Y^{\pm1})=
+      \chi_{\mathbf{3}}((XY)^{\pm1})=0.
       \label{eq:delta27-chars}
     \end{equation}
-    where $\omega = e^{2\pi i/3}$.
-    The adjacency eigenvalue formula~\eqref{eq:mu-formula-2I} then gives
+    The normalized trace is therefore
     \begin{equation}
-      \mu_{\mathbf{3}}
-      = \frac{1}{3}\bigl(1 + 1 + \omega + \omega^{-1} + \omega + \omega^{-1}\bigr)
-      = \frac{1}{3}\bigl(2 + 2(\omega + \bar\omega)\bigr)
-      = \frac{1}{3}(2 - 2) = 0,
+      \tfrac13\operatorname{tr}T_{\mathbf{3}}=0,
       \label{eq:delta27-mu0}
     \end{equation}
-    using $\omega + \bar\omega = 2\cos(2\pi/3) = -1$.
-    Hence $\lambda_{\mathbf{3}} = 6$.
+    an average adjacency value, not a scalar adjacency eigenvalue.
 
-    \subsubsection{Proto-hierarchy on $\Delta(27)$}
+    \subsubsection{Exact spectrum on $\Delta(27)$}
 
-    The nine abelian characters are parametrised by $(a,b) \in (\mathbb{Z}/3\mathbb{Z})^2$
-    via $\chi_{a,b}(X^i Y^j Z^k) = \omega^{ai+bj}$.
-    The corresponding adjacency eigenvalues are
+    The nine abelian characters are parametrised by $(a,b)\in(\mathbb Z/3\mathbb Z)^2$
+    via $\chi_{a,b}(X^iY^jZ^k)=\omega^{ai+bj}$, where $\omega=e^{2\pi i/3}$.
+    Their scalar adjacency eigenvalues are
     \begin{equation}
-      \mu_{a,b}
-      = 2\cos\!\tfrac{2\pi a}{3} + 2\cos\!\tfrac{2\pi b}{3}
-      + 2\cos\!\tfrac{2\pi(a+b)}{3}.
+      \mu_{a,b}=2\cos\tfrac{2\pi a}{3}+2\cos\tfrac{2\pi b}{3}
+        +2\cos\tfrac{2\pi(a+b)}{3}.
       \label{eq:delta27-abelian-mu}
     \end{equation}
-    For $(a,b) \in \{(1,0),(0,1),(1,1),(2,0),(0,2),(2,2)\}$ one finds $\mu_{a,b} = 0$,
-    so $\lambda_{a,b} = 6$: these abelian sectors are degenerate with the Weil pair.
-    The maximum non-trivial eigenvalue occurs at $(a,b)=(1,2)$ and its permutations, giving
-    $\mu_{1,2} = -3$ and $\lambda_{1,2} = 9$.
+    The trivial character has $\mu=6$.
+    The labels $(1,1),(2,2)$ have $\mu=-3$; the other six nontrivial labels have $\mu=0$.
+    Their Laplacian eigenvalues are respectively $0$, $9$ and $6$.
 
-    The admissibility contrast at the $\Delta(27)$ level is therefore
+    The exact integer regular adjacency matrix has characteristic polynomial
+    \[
+      t^6(t-6)(t+3)^2(t^3-9t-9)^6.
+    \]
+    Each conjugate three-dimensional block has characteristic polynomial $t^3-9t-9$:
+    the nine one-dimensional blocks account for the linear factors, and the conjugate blocks
+    are isospectral, each repeated three times in the regular representation.
+    Consequently the three Laplacian eigenvalues in each faithful block are the roots of
     \begin{equation}
-      R_{\Delta(27)}
-      = \sqrt{\frac{\lambda_{\max}}{\lambda_{\mathbf{3}}}}
-      = \sqrt{\frac{9}{6}}
-      = \sqrt{\frac{3}{2}}
-      \approx 1.225,
+      u^3-18u^2+99u-153=0,
+      \qquad u\approx2.5885258722,\ 7.1847925309,\ 8.2266815969.
       \label{eq:delta27-R}
     \end{equation}
-    but this ratio compares $\lambda_{\mathbf{3}}$ against the worst \emph{abelian} sector.
-    The Weil pair does \emph{not} strictly dominate \emph{all} abelian sectors: six abelian
-    characters share $\lambda = 6$ with the Weil representation.
-    The $\Delta(27)$ result is therefore a \emph{proto-hierarchy}: it establishes the
-    $\mu_{\mathbf{3}} = 0$ structural anchor, but the strict dominance of the
-    three-dimensional sector over all competitors is obtained on $\Sigma(168)$.
-    The $\mathrm{SU}(2)$ side differs: $Q_8$ already gives strict dominance of the
-    two-dimensional sector, and on $2I$ spin~$\tfrac{1}{2}$ is tied with spin~$\tfrac{3}{2}$.
+    They are distinct from $6$: there is no degeneracy with the six abelian sectors at that level.
+    The conjugate blocks share a spectrum, but no single scalar-sector admissibility contrast
+    describes them; the envelope applies to their individual eigenmodes.
+    The smallest nontrivial eigenvalue belongs to these blocks, whereas their other modes lie
+    above the abelian level $6$.
+    The script \texttt{code/delta27\_spectrum.py} constructs this graph from its group law and
+    verifies both regular characteristic polynomials exactly, without changing $S_{27}$.
+    On $\Sigma(168)$ below, the conjugacy-invariant generating set instead makes each block scalar.
 
   \subsection{$\Sigma(168) = \mathrm{PSL}(2,7)$: conjugacy classes and character table}
     \label{sec:sigma168-chars}
@@ -2210,8 +2188,8 @@ $\Delta(27)$ and $\Sigma(168)$}
       three structural requirements for a spectral admissibility generating set:
       \begin{enumerate}
         \item[(i)] \textbf{Symmetry.}
-        $C_4$ is closed under inversion: for any $g \in C_4$, the relation $g^4 = e$ gives
-        $g^{-1} = g^3$, and since $C_4$ is a conjugacy class, $g^3 \in C_4$.
+        $C_4$ is closed under inversion: inversion preserves element order,
+        and $C_4$ is the unique conjugacy class of order-four elements in this group.
         The Cayley graph $\mathrm{Cay}(\Sigma(168), C_4)$ is therefore undirected.
         \item[(ii)] \textbf{Generation.}
         $C_4$ generates $\Sigma(168)$: every non-trivial conjugacy class of a simple group
@@ -2225,18 +2203,19 @@ $\Delta(27)$ and $\Sigma(168)$}
         $\mu_\rho = |C_4|\,\chi_\rho(C_4)/\dim\rho$.
       \end{enumerate}
       Moreover, $C_4$ is the unique conjugacy class of $\Sigma(168)$ realising the eigenvalue
-      triple $\{i,-i,1\}$ in the faithful $\mathbf{3}$-representation, making it the
-      minimal-order class that detects the $\mathrm{SU}(3)$ triplet structure.
+      triple $\{i,-i,1\}$ in the faithful $\mathbf{3}$-representation, which specifies the class used here; this is not a selection of the group from admissibility.
       It is the $\mathrm{SU}(3)$ analogue of the generating set $S = 10a \cup 10b$ on $2I$
-      (Section~\ref{sec:step5}), which was also a single conjugacy class satisfying (i)--(iii).
+      (Section~\ref{sec:step5}), which is a union of two conjugacy classes.
+      Both generating sets are central in the group algebra, which suffices for scalar adjacency blocks.
     \end{lemma}
 
     \begin{proof}
       Items~(i)--(iii) follow from the definitions and standard group theory as stated.
-      For the uniqueness claim: $C_2$ gives eigenvalues $\{-1,-1\}$ (no fixed point), $C_3$
+      For the uniqueness claim: $C_2$ gives eigenvalues $\{1,-1,-1\}$, $C_3$
       gives $\{1,\omega,\omega^2\}$, $C_7$ and $C_7'$ give non-real eigenvalue triples.
       Only $C_4$ produces a triple $\{i,-i,1\}$ with $\chi_{\mathbf{3}} \in \mathbb{Z}_{>0}$
-      and $\det = 1$, as required by $\mathrm{SU}(3)$.
+      and $\det = 1$ for this specified triple.
+      Determinant one alone does not distinguish it from the other classes of this $\mathrm{SU}(3)$ subgroup.
     \end{proof}
 
   \subsection{Adjacency eigenvalues and spectral hierarchy}
@@ -2365,15 +2344,15 @@ $\Delta(27)$ and $\Sigma(168)$}
         \hline
         $Q_8$ & $\mathrm{SU}(2)$ & 6  & 6  & $\sqrt{4/3} \approx 1.155$ \\
         $2I$  & $\mathrm{SU}(2)$ & 24 & 18 & $\sqrt{14/9} \approx 1.247$ \\
-        $\Delta(27)$ & $\mathrm{SU}(3)$ & 6 & 6 & $\sqrt{3/2} \approx 1.225$
-        (degenerate) \\
+        $\Delta(27)$ & $\mathrm{SU}(3)$ & 6 & $2.589\ldots$ & non-scalar blocks \\
         $\Sigma(168)$ & $\mathrm{SU}(3)$ & 42 & 28 & $\sqrt{12/7} \approx 1.309$ \\
         \hline
       \end{tabular}
       \caption{Admissibility ratio $R$ for the finite subgroups of $\mathrm{SU}(2)$ and
       $\mathrm{SU}(3)$ studied.
-      For $\Delta(27)$, the ratio is labelled ``degenerate'' because the Weil pair ties
-      with six abelian sectors at $\lambda = 6$.
+      The $2I$ contrast is restricted to the listed spin-type sectors.
+      For $\Delta(27)$, each faithful three-dimensional block has three distinct eigenvalues,
+      so no single scalar-sector ratio is listed.
       For $\Sigma(168)$, the ratio is strict.}
       \label{tab:full-chain}
     \end{table}
@@ -2456,14 +2435,14 @@ $\Delta(27)$ and $\Sigma(168)$}
 
   \paragraph{Step~7 ($\Delta(27)$ and $\Sigma(168)$).}
     The two $\mathrm{SU}(3)$ subgroups produce parallels of Steps~4 and~5.
-    On $\Delta(27) = \mathrm{Heis}_3(\mathbb{F}_3)$, the character sum
-    $\mu_{\mathbf{3}} = 0$ establishes the $\mathrm{SU}(3)$ structural anchor via
-    the Weil tracelessness identity; however, the hierarchy is degenerate (six abelian
-    sectors share $\lambda = 6$ with the Weil pair, giving $R_{\Delta(27)} =
-    \sqrt{3/2} \approx 1.225$ against the worst abelian sector only).
+    On $\Delta(27)=\mathrm{Heis}_3(\mathbb F_3)$, the faithful three-dimensional blocks have
+    zero adjacency trace but are not scalar.
+    Their exact adjacency polynomial is $t^3-9t-9$, giving the three Laplacian values
+    of~\eqref{eq:delta27-R}; the conjugate blocks are isospectral.
+    Six abelian sectors have eigenvalue $6$, without any faithful-block degeneracy at that value.
     On $\Sigma(168) = \mathrm{PSL}(2,7)$, the character identity
     $\chi_{\mathbf{3}}(g) = 1$ for all $g \in C_4$ fixes $\lambda_{\mathbf{3}} = 28$ and
-    yields the strict four-level hierarchy
+    yields the strict three-level nontrivial hierarchy
     \begin{equation}
       \lambda_{\mathbf{3}} = \lambda_{\bar{\mathbf{3}}} = 28
       \;<\;
@@ -2474,14 +2453,14 @@ $\Delta(27)$ and $\Sigma(168)$}
     \end{equation}
     with admissibility contrast $R_{\Sigma(168)} = \sqrt{12/7} \approx 1.309$.
     The fundamental and anti-fundamental representations $\mathbf{3}$ and $\bar{\mathbf{3}}$
-    are co-admissible and strictly dominate all competitors, in exact analogy with
-    $\lambda_{1/2} = \lambda_{3/2}$ on $2I$.
+    are co-admissible and strictly dominate all other nontrivial sectors.
+    The $2I$ tie instead pairs spin $\tfrac12$ with spin $\tfrac32$.
 
   \paragraph{The full picture.}
     The admissibility ratios measured are $\sqrt{4/3}$ on $Q_8$ and $\sqrt{14/9}$ on $2I$,
     the values $R_p$ of Table~\ref{tab:lps-chain} for the LPS quaternions, and
-    $\sqrt{3/2}$ (degenerate) on $\Delta(27)$ and $\sqrt{12/7}$ on $\Sigma(168)$.
-    They exceed $1$ in every case.
+    $\sqrt{12/7}$ on $\Sigma(168)$.
+    On $\Delta(27)$ the envelope must instead be evaluated on the individual modes of each block.
     They do not form sequences: the LPS family is not a subgroup of $\mathrm{SU}(2)$,
     $\Delta(27)$ and $\Sigma(168)$ are not nested, and no continuum limit of $R$ is derived.
     An LPS-type family for $\mathrm{SU}(3)$ is open (compare
@@ -2494,25 +2473,25 @@ $\Delta(27)$ and $\Sigma(168)$}
     established by these results.
 
     The algebraic origin of the hierarchy is uniform across the groups studied.
-    On each group studied, no non-trivial sector has higher character coherence with the
-    generating set $S$ than the lowest-dimensional faithful representations, with ties (spin
-    $\tfrac{3}{2}$ on $2I$, six abelian sectors on $\Delta(27)$).
-    This coherence, measured by $\kappa_j = \mu_j/d$ (with $d = |S|$), is the
-    fundamental observable driving the admissibility selection.
+    For the central generating sets of $Q_8$, $2I$ and $\Sigma(168)$, character sums give scalar
+    adjacency blocks and identify the maximally admissible sectors, with the stated tie on $2I$.
+    For $\Delta(27)$, normalized character sums give block averages only; mode-resolved spectra
+    are necessary to apply the admissibility envelope.
 
   \paragraph{Summary.}
     The analysis demonstrates that, on the Cayley graphs of $Q_8$, $2I$, $\Delta(27)$ and
     $\Sigma(168)$ studied here, and for the $\mathrm{SU}(2)$ averages of the LPS quaternions,
     the local bounded-flux constraint selects the lowest-dimensional non-abelian sector
-    as the most admissible (tied with abelian sectors on $\Delta(27)$).
+    as containing the most admissible nontrivial modes.
+    On $\Delta(27)$ this does not make the entire faithful block a scalar sector.
     This selection is purely spectral: it requires no additional dynamical
     principle beyond the constraint itself and the algebraic structure of the
     generating set.
     The mechanism survives the non-linear DBI correction on $Q_8$, persists
     through the explicit spin tower of $2I$, holds for the $\mathrm{SU}(2)$ averages of the
-    LPS quaternions at every prime tested, and now admits an exact parallel on the
+    LPS quaternions at every prime tested, and has a corresponding scalar-block example on the
     $\mathrm{SU}(3)$ subgroup $\Sigma(168)$.
-    It constitutes a minimal but complete demonstration that bounded
+    These finite examples demonstrate that bounded
     relational capacity can favour low-dimensional non-abelian sectors through
     spectral admissibility alone, uniformly on the finite subgroups of $\mathrm{SU}(2)$ and
     $\mathrm{SU}(3)$ studied.
