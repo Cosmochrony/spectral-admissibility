@@ -299,7 +299,7 @@ assert sum(class_sz.values()) == 120
 CT = {
     'chi1 (spin 0)':   [1,  1,  1,  1,  1,     1,     1,  1,      1    ],
     'chi2 (spin 1/2)': [2, -2, -1,  0,  iphi,  -phi,   1,  phi,  -iphi  ],
-    'chi3 (spin 1)':   [3,  3,  0, -1,  phi,   -iphi,  0, -iphi,  phi   ],
+    'chi3 (spin 1)':   [3,  3,  0, -1, -iphi,    phi,  0,   phi, -iphi  ],
     'chi4 (spin 3/2)': [4, -4,  1,  0, -1,     -1,    -1,  1,     1     ],
     'chi5 (spin 2)':   [5,  5, -1,  1,  0,      0,    -1,  0,     0     ],
     'chi6 (spin 5/2)': [6, -6,  0,  0,  1,      1,     0, -1,    -1     ],
